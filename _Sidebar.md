@@ -17,11 +17,12 @@
 * [[goto]]
 * [[exit]]
 ### Loops
-    * [[do...until]]
-    * [[while]]
-    * [[for]]
-    * [[next]]
-    * [[break and continue]]
+* [[do...until]]
+* [[while]]
+* [[for]]
+* [[next]]
+* [[break and continue]]
+
 ### Conditional operators
 * [[if]]
 
