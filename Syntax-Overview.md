@@ -43,3 +43,5 @@ go_ahead:
 // continue your script
 ```
 
+### 5. No semicolon `;` is required
+As each statement runs on its own line, there is no need to finalize a statement with a `;` semicolon.
