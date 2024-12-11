@@ -19,3 +19,28 @@ As scriptor is optimized for run-performance to allow the scripts to execute as-
 
 This results in a bigger resource hunger when compiling, for the benefit of a lightning-fast runtime execution of the script.\
 Therefore, compile your scripts at game start and just `.run()` them when you need them during your running game.
+
+## Rebinding the Owner
+When you create a game with lots of objects of the same kind, like Bullets or Cards or NPC's, which are all three typical consumers of scripts, you will find it ineffective, to create hundreds of copies of the same script and also compile them hundreds of times.
+
+Scripts run in sync, meaning, in one single frame, as any other function does. Therefore, only one script can run at any time.
+So you can freely rebind any script to another owner, by simply specifying it, when you call the `run()` method:
+
+```js
+_script.run(_owner, [_recompile]);
+```
+There is an optional, second argument available, telling scriptor, whether it shall recompile the script before running it.
+
+When is this necessary?\
+Always, when you rebind the script to another _type_ of owner. To understand this, a little explanation of the compile-process is necessary:
+
+When you compile a script, your source code gets parsed and split into _words_, but this is not the same as simply splitting by blank characters. A word is a term, that in itself, makes sense.\
+Here are some examples:
+```js
+var pos=self.get_position() // Split into "var", "pos", "=", "self.get_position", "(", ")"
+pos.x*=2                    // Split into "pos.x", "*=", "2"
+```
+As you can see, _call chains_, i.e. terms that contain a dot-notation are kept as one word. This is needed to follow the path of a call chain.
+During compile, scriptor follows the path (in this case in the owner as it is a `self.` statement), to make sure, the function or variable really exists on that instance.
+
+Now when you rebind to another _type_, it might not have this method available and then the script would crash.
