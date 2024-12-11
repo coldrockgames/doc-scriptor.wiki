@@ -22,6 +22,7 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
 
 ### 1. Prepare your script
 These steps are typically done during startup of your game (loading screen).
+Each script is bound to an `_owner` object (can be a game object or a struct). This `_owner` is accessible in your script through `self.`
 ```
 var scr = new Scriptor(_owner, @"
     
@@ -30,10 +31,14 @@ var scr = new Scriptor(_owner, @"
 ");
 
 if (!scr.compile())
-    throw("Some errormesssage");
+    throw("Some error messsage");
 ```
 
 After you have compiled your script, you may start it any time:
 ```js
 scr.run();
 ```
+
+Of course, you may modify, or even dynamically create any script code at runtime, and re-compile the script whenever you need to.
+
+`scriptor` is optimized for run-performance. Compiling a script may take some time, depending on your script, even a whole millisecond or two, so consider compiling only during loading screens. Running the script is very fast then:
