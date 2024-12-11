@@ -1,0 +1,19 @@
+# Welcome!
+
+`scriptor` is a powerful scripting language which runs in your game. You can create, compile and execute scripts at runtime.
+
+The syntax is close to `gml`, with a touch of good old `BASIC` and a little spice of `command shell scripting`.
+
+## Main Feature Headlines
+* `scriptor` is **fast**. Most scripts run in less than 100 microseconds, you won't notice much performance impact (depends on your script though).
+* Access any global variable, local variable or create private variables only in your script.
+* Call *any* function, be it a local method, a global function or even a built-in `gml` function.
+* All major control structures of a language are available:
+  * Loops: `for`, `while`, `do...until`
+  * Conditions: `if`
+  * Sequences: Even call chains are supported, i.e. `self.struct1.struct2.method(...)`
+  * Arrays: Arrays are supported, all the most important gml-array functions are available (`array_push/pop/shift`, `array_first/last`, `array_insert/remove`...)
+  * Structs: Create any struct, in your script, the owner of the script or even global
+* `#macro` support, just as you are used to from `gml`. Macro resolution is recursive.
+* `#include` support. Create global scriptor modules and `#include` them, where you need them
+* `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, etc.
