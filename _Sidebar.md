@@ -22,8 +22,8 @@
     * [[for]]
     * [[next]]
     * [[break and continue]]
-* Conditional operators
-    * [[if]]
+* Conditionals
+    * [[if statement]]
 
 ## Scriptor Modules
 * [[Module Functions]]
