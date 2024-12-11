@@ -12,24 +12,22 @@
 * [[Jump Labels]]
 * [[Comments]]
 
-### Commands
-* [[var]]
-* [[goto]]
-* [[exit]]
-### Loops
-* [[do...until]]
-* [[while]]
-* [[for]]
-* [[next]]
-* [[break and continue]]
-
-### Conditional operators
-* [[if]]
-
+* Commands
+    * [[var]]
+    * [[goto]]
+    * [[exit]]
+* Loops
+    * [[do...until]]
+    * [[while]]
+    * [[for]]
+    * [[next]]
+    * [[break and continue]]
+* Conditional operators
+    * [[if]]
 
 ## Scriptor Modules
 * [[Module Functions]]
 * [[Create Your Own Modules]]
 
-## Raptor compability
+## Raptor compatibility
 * [[Raptor Modules]]
