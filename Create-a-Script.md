@@ -4,7 +4,8 @@ To create a new script, you only need to create an instance of the `Scriptor` cl
 var _script = new Scriptor(_owner, _name, _script_source_code);
 ```
 
-Each script is bound to an `owner`, which can be any struct class or a game object. This owner is available in the script as `self.`, means, the script acts as if it would be "a part of the owner".\
+Each script is bound to an `owner`, which can be any struct class or a game object. This owner is available in the script as `self.`, means, the script acts as if it would be "a part of the owner".
+
 Give your script a meaningful name, so you get a clear indication in which script a (compile- or runtime-)error occurred.
 
 By default, a script is not automatically compiled, when created, but you can do so, if you wish, by immediately calling `.compile()` on the constructor. This is a builder function, it returns `self`, so this call is perfectly valid to create-and-compile a script in one go:
