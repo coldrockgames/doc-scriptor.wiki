@@ -34,6 +34,7 @@ if (!scr.compile())
     throw("Some error messsage");
 ```
 
+### 2. Run it
 After you have compiled your script, you may start it any time:
 ```js
 scr.run();
