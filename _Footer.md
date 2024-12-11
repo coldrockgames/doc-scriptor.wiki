@@ -1,5 +1,2 @@
-Raptor core: [[Macros]] ● [[Logger]] ● [[Controllers]] ● [[LG Localization]] ● [[RACE (The Random Content Engine)]] ● [[Savegame System]]<br/>
-Game modules: [[UI Subsystem]] ● [[Animation]] ● [[StateMachine]] ● [[Shaders]] ● [[Particle Effects]] ● [[Tools, other Objects and Helpers]]
-
-[Back to Repo](https://github.com/Grisgram/gml-raptor) ● [Wiki Home](https://github.com/Grisgram/gml-raptor/wiki)
+[Back to Repo](https://github.com/Grisgram/gml-raptor) ● [Wiki Home](https://github.com/coldrockgames/doc-scriptor/wiki)
  ● Copyright © [coldrock.games](https://www.coldrock.games)
