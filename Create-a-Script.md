@@ -33,7 +33,7 @@ _script.run([_owner], [_recompile]);
 Calling `run()` without any arguments specified will rerun the script on the current owner without recompile.
 There is an optional, second argument available, telling scriptor, whether it shall recompile the script before running it.
 
-When is this necessary?\
+**When is this necessary?**\
 Always, when you rebind the script to another _type_ of owner. To understand this, a little explanation of the compile-process is necessary:
 
 When you compile a script, your source code gets parsed and split into _words_, but this is not the same as simply splitting by blank characters. A word is a term, that in itself, makes sense.\
@@ -43,6 +43,6 @@ var pos=self.get_position() // Split into "var", "pos", "=", "self.get_position"
 pos.x*=2                    // Split into "pos.x", "*=", "2"
 ```
 As you can see, _call chains_, i.e. terms that contain a dot-notation are kept as one word. This is needed to follow the path of a call chain.
-During compile, scriptor follows the path (in this case in the owner as it is a `self.` statement), to make sure, the function or variable really exists on that instance.
+During compile, scriptor follows the path (in this case, in the owner, as it is a `self.` statement), to make sure, the function or variable really exists on that instance.
 
 Now when you rebind to another _type_, it might not have this method available and then the script would crash.
