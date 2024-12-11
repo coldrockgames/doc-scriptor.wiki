@@ -2,6 +2,8 @@ If you ever tried to do "reflection-like" things in gml, you will likely have fa
 
 As long as we don't have a way to directly get the function pointer to a built-in, we are forced to use some translation dictionary, from the name to the function.
 
+So, if you want to call functions like `array_push` or `asset_get_index` in your scriptor script, we need to help gml a little bit here.
+
 ## ScriptorGml
 This script, located directly in the `gml-scriptor` folder of your project, is exactly that: A translation dictionary.
 
