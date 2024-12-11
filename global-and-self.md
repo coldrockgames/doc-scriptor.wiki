@@ -9,6 +9,8 @@ It is important to understand the scopes, when writing a script.
 ### Script Variable Scope
 You can do this with or without the keyword `var`. A script variable exists only inside the script and is automatically deleted when the script ends.
 
+Using `var` has the advantage of raising an error, if the variable is already declared. This can save you from accidental reusing a variable name in the script and overwriting data.
+
 These examples create script variables:
 ```js
 var myvar = 15
