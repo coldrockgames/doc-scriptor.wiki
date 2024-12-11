@@ -1,5 +1,16 @@
 Once you have included the `gml-scriptor.yymps` file in your project, or created a new project from the `gml-raptor-pro` template, you find a folder `gml-scriptor` in the `_gml_raptor_packages_` folder of the asset browser:
 
-|||
-|---|---|
-|![image](https://github.com/user-attachments/assets/c84ec7f9-9907-4b68-8402-13ad3bedcccd)|All files are prefixed with `Scriptor` (for classes),<br/> or `scriptor_` (for global functions),<br/> to minimize the risk of a name-clash with your project.<br/><br/>There are only 2 Files, you will be interacting with directly:<br/>* `Scriptor` (the main class)<br/>* `ScriptorGml` in case, you need to extend the available `gml` functions<br/><br/>As scriptor is a raptor-pro component,<br/>you also receive two modules:<br/>* The `raptor` module and<br/>* The `logger` module<br/><br/>Both modules offer some functionality of raptor<br/>to be available in your scripts.<br/><br/>You can create and add as many modules as you like.<br/>More on that in [[Create Your Own Modules]].|
+![image](https://github.com/user-attachments/assets/fe23e3ea-bcb6-46d1-b969-0dc4f4f22133)
+
+All files are prefixed with `Scriptor` (for classes), or `scriptor_` (for global functions), to minimize the risk of a name-clash with your project.\
+There are only 2 Files, you will be interacting with directly:
+* `Scriptor` (the main class)
+* `ScriptorGml` in case, you need to extend the available `gml` functions
+
+As scriptor is a `raptor-pro` component, you also receive two modules:
+* The `raptor` module and
+* The `logger` module
+
+Both modules offer some functionality of raptor to be available in your scripts.\
+You can create and add as many modules as you like. More on that in [[Create Your Own Modules]].
+
