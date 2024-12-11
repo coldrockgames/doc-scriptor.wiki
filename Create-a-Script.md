@@ -34,18 +34,8 @@ _script.run([_owner], [_recompile]);
 Calling `run()` without any arguments specified will rerun the script on the current owner without recompile.
 You may, however, rebind the script to a new owner here, as well as forcing a recompile of the script.
 
-### When is this necessary?
-Always, when you rebind the script to another _type_ of owner, or when you modified the source code of the script. To understand this, a little explanation of the compile-process is necessary:
+### When is a recompile necessary?
+Only when you modified the source code of the script. 
 
-When you compile a script, your source code gets parsed and split into _words_, but this is not the same as simply splitting by blank characters. A word is a term, that in itself, makes sense.\
-Here are some examples:
-```js
-var pos=self.get_position() // Split into "var", "pos", "=", "self.get_position", "(", ")"
-pos.x*=2                    // Split into "pos.x", "*=", "2"
-```
-As you can see, _call chains_, i.e. terms that contain a dot-notation are kept as one word. This is needed to follow the path of a call chain.
-During compile, scriptor follows the path (in this case, in the owner, as it is a `self.` statement), to make sure, the function or variable really exists on that instance.
-
-Now when you rebind to another _type_, it might not have this method available and then the script would crash.
-
+To run a script under a new _owner_, simply call `run(_owner)` to rebind it on-the-fly.\
 If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
