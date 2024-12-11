@@ -47,3 +47,5 @@ As you can see, _call chains_, i.e. terms that contain a dot-notation are kept a
 During compile, scriptor follows the path (in this case, in the owner, as it is a `self.` statement), to make sure, the function or variable really exists on that instance.
 
 Now when you rebind to another _type_, it might not have this method available and then the script would crash.
+
+If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
