@@ -23,7 +23,7 @@ This results in a bigger resource hunger when compiling, for the benefit of a li
 Therefore, compile your scripts at game start and just `.run()` them when you need them during your running game.
 
 ## Rebinding the Owner
-When you create a game with lots of objects of the same kind, like Bullets or Cards or NPC's, which are all three typical consumers of scripts, you will find it ineffective, to create hundreds of copies of the same script and also compile them hundreds of times.
+When you create a game with lots of objects of the same kind, like Bullets or Cards or NPCs, which are all three typical consumers of scripts, you will find it ineffective, to create hundreds of copies of the same script and also compile them hundreds of times.
 
 Scripts run in sync, meaning, in one single frame, as any other function does. Therefore, only one script can run at any time.
 So you can freely rebind any script to another owner, by simply specifying it, when you call the `run()` method:
