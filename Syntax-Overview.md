@@ -27,7 +27,7 @@ if self.hitpoints == 0 then exit
 ```
 
 ### 4. There is no "else"
-if-then-else is implemented in the same way, you would do it in a command shell script: with _goto_ and a _jump over_, like shown below.
+Due to the single-line rule#2 above, if-then-else is implemented in the same way, you would do it in a command shell script: with _goto_ and a _jump over_, like shown below.
 
 The same pattern can be used to simulate a multi-line _then_ part, by simply creating a jump label to the end of the block.
 
