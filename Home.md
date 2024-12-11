@@ -42,4 +42,4 @@ scr.run();
 
 Of course, you may modify, or even dynamically create any script code at runtime, and re-compile the script whenever you need to.
 
-`scriptor` is optimized for run-performance. Compiling a script may take some time, depending on your script, even a whole millisecond or two, so consider compiling only during loading screens. Running the script is very fast then:
+`scriptor` is optimized for run-performance. Compiling a script may take some time, depending on your script, even a whole millisecond or two, so consider compiling only during loading screens. Running the script is very fast then!
