@@ -12,10 +12,10 @@
 * [[Jump Labels]]
 * [[Comments]]
 
-* Commands
-    * [[var]]
-    * [[goto]]
-    * [[exit]]
+## Commands
+* [[var]]
+* [[goto]]
+* [[exit]]
 * Loops
     * [[do...until]]
     * [[while]]
