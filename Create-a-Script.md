@@ -32,10 +32,10 @@ So you can freely rebind any script to another owner, by simply specifying it, w
 _script.run([_owner], [_recompile]);
 ```
 Calling `run()` without any arguments specified will rerun the script on the current owner without recompile.
-There is an optional, second argument available, telling scriptor, whether it shall recompile the script before running it.
+You may, however, rebind the script to a new owner here, as well as forcing a recompile of the script.
 
-**When is this necessary?**\
-Always, when you rebind the script to another _type_ of owner. To understand this, a little explanation of the compile-process is necessary:
+### When is this necessary?
+Always, when you rebind the script to another _type_ of owner, or when you modified the source code of the script. To understand this, a little explanation of the compile-process is necessary:
 
 When you compile a script, your source code gets parsed and split into _words_, but this is not the same as simply splitting by blank characters. A word is a term, that in itself, makes sense.\
 Here are some examples:
