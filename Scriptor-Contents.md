@@ -5,7 +5,7 @@ Once you have included the `gml-scriptor.yymps` file in your project, or created
 All files are prefixed with `Scriptor` (for classes), or `scriptor_` (for global functions), to minimize the risk of a name-clash with your project.\
 There are only 2 Files, you will be interacting with directly:
 * `Scriptor` (the main class)
-* `ScriptorGml` in case, you need to extend the available `gml` functions
+* `ScriptorGml` in case, you need to extend the available `gml` functions (see [[Call a gml Function]])
 
 As scriptor is a `raptor-pro` component, you also receive two modules:
 * The `raptor` module and
