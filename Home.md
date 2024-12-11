@@ -16,7 +16,7 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
   * Structs: Create any struct, in your script, the owner of the script or even global
 * `#macro` support, just as you are used to from `gml`. Macro resolution is recursive.
 * `#include` support. Create global scriptor modules and `#include` them, where you need them. The include engine is also recursive, so you may include things, that include other things.
-* `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, etc.
+* `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, even the `Logger`, etc.
 
 ## How does it look like?
 
