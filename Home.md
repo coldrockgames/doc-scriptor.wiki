@@ -17,3 +17,23 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
 * `#macro` support, just as you are used to from `gml`. Macro resolution is recursive.
 * `#include` support. Create global scriptor modules and `#include` them, where you need them
 * `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, etc.
+
+## How does it look like?
+
+### 1. Prepare your script
+These steps are typically done during startup of your game (loading screen).
+```
+var scr = new Scriptor(_owner, @"
+    
+    // Your script code goes here
+    
+");
+
+if (!scr.compile())
+    throw("Some errormesssage");
+```
+
+After you have compiled your script, you may start it any time:
+```js
+scr.run();
+```
