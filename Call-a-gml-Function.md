@@ -71,6 +71,11 @@ function ScriptorGmlExecutor() {
 		"gml_string_trim"		: string_trim,
 		"gml_string_trim_end"		: string_trim_end,
 		"gml_string_trim_start"		: string_trim_start,
+		"gml_struct_get"		: struct_get,
+		"gml_struct_set"		: struct_set,
+		"gml_struct_exists"		: struct_exists,
+		"gml_struct_remove"		: struct_remove,
+		"gml_struct_get_names"		: struct_get_names,
 		"gml_tan"			: tan,
 	};
 }
