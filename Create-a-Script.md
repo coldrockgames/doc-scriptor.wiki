@@ -27,8 +27,9 @@ Scripts run in sync, meaning, in one single frame, as any other function does. T
 So you can freely rebind any script to another owner, by simply specifying it, when you call the `run()` method:
 
 ```js
-_script.run(_owner, [_recompile]);
+_script.run([_owner], [_recompile]);
 ```
+Calling `run()` without any arguments specified will rerun the script on the current owner without recompile.
 There is an optional, second argument available, telling scriptor, whether it shall recompile the script before running it.
 
 When is this necessary?\
