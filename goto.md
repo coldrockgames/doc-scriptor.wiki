@@ -5,7 +5,7 @@ Scriptor is organized like a command shell script. As there are no functions, co
 goto jump_label
 ```
 
-A `goto` jump to a defined [[Jump Label|Jump Labels]] somewhere in your script.
+A `goto` jumps to a defined [[Jump Label|Jump Labels]] somewhere in your script and continues execution there.
 
 ```js
 if some_bool == false goto skip_over
