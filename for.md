@@ -9,6 +9,8 @@ next
 
 The syntax of the for loop in scriptor is the same as in the BASIC language. You declare a variable and the range to count it. Optionally you may add a step size (the increment) of each iteration in the loop. This increment may be a negative number to create count-down loops instead of count-up loops.
 
+The default increment is `1`.
+
 A simple count-up loop
 ```js
 for i = 1 to 10
