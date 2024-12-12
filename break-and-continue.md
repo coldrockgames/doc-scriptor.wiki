@@ -12,4 +12,4 @@ continue
 
 `break` steps out of the loop, ignoring the exit condition and continues the script execution in the first line after the loop.
 
-`continue` immediately returns to the beginning of the loop and immediately checks the exit condition.
+`continue` immediately returns to the beginning of the loop and checks the exit condition.
