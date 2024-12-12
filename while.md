@@ -1,0 +1,10 @@
+Similar to the `for` loop, the `while` is also an _Entry-controlled loop_. It repeats until the condition is false.
+
+### Definition
+```
+while 
+
+next
+```
+
+Similar to the `for` loop, the `while` loop is also 
