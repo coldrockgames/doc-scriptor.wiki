@@ -9,4 +9,4 @@ next
 
 Similar to the `for` loop, the `while` loop is also closed by a [[next]] statement.
 
-The code inside the loop is repeated, until the _<condition>_ becomes `false`.
+The code inside the loop is repeated, until the _condition_ becomes `false`.
