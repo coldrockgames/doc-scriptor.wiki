@@ -13,7 +13,8 @@ The default increment is `1`.
 
 The code inside the loop is repeated until the value of the _variable_ is exact or greater (or less than, if counting down) the _end_ value. If the value of the variable is exact the _end_ value, the loop iterates a last time.
 
-In other words, in a `for i = 1 to 10`, the first loop iteration runs with `i = 1` and the last iteration runs with `i = 10`.\Both edges are _inclusive_.
+In other words, in a `for i = 1 to 10`, the first loop iteration runs with `i = 1` and the last iteration runs with `i = 10`.\
+Both edges are _inclusive_.
 
 A simple count-up loop:
 ```js
