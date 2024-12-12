@@ -1,0 +1,22 @@
+### Definition
+```
+for variable = begin to end [step increment]
+    // ...
+next
+```
+
+The syntax of the for loop in scriptor is the same as in the BASIC language. You declare a variable and the range to count it. Optionally you may add a step size (the increment) of each iteration in the loop. This increment may be a negative number to create count-down loops instead of count-up loops.
+
+All three parts of a `for` loop may be expressions, so this is valid:
+```js
+for i = self.bullets.current to self.bullets.maximum step self.bullets.ammosize
+    // ...
+next
+```
+
+Counting down to zero:
+```
+for i = 10 to 0 step -1
+    // ...
+next
+```
