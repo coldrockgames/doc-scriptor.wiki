@@ -10,8 +10,8 @@ The _if statement_ allows you to make a _decision_ in your code. You _must_ defi
 if self.enemy.count == 0 then exit
 
 // check a bool. "short" syntax (omit "==true" or "==false" is allowed!)
-if self.enemy.has_shield goto shielded
+if self.enemy.has_shield then goto shielded
 // or
-if !self.enemy.has_shield goto no_shield
+if !self.enemy.has_shield then goto no_shield
 
 ```
