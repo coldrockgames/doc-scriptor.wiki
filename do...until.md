@@ -2,7 +2,7 @@
 ```
 do
     // write the code to be repeated here
-until [conditional_expression]
+until <condition>[==true]
 ```
 
 `do...until` is an _exit-controlled-loop_, this means, the content of the loop is executed _at least once_, as the exit-condition is only evaluated at the end of the loop, in contrast to a `while` or a `for` loop, which check the condition at their beginning.
