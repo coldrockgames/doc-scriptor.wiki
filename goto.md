@@ -7,7 +7,7 @@ goto jump_label
 
 A `goto` jump to a defined [[Jump Label|Jump Labels]] somewhere in your script.
 
-```
+```js
 if some_bool == false goto skip_over
 // do something if some_bool == true
 
