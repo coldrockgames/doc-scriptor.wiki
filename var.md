@@ -5,7 +5,7 @@ Aside of that, `var` has no performance impact at runtime.
 
 ### Definition
 ```
-var variable_name = [value|expression|initializer]
+var <variable_name> = [value|expression|initializer]
 ```
 
 ```js
