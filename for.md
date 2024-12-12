@@ -2,7 +2,7 @@ The `for` loop, is an _Entry-controlled loop_. It's exit condition is checked at
 
 ### Definition
 ```
-for variable = begin to end [step increment]
+for <variable> = <begin> to <end> [step <increment>]
     // ...
 next
 ```
