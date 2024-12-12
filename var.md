@@ -1,4 +1,4 @@
-The keyword `val` is optional for the declaration of a script variable.
+The keyword `var` is optional for the declaration of a script variable.
 
 If you use it, you can receive an error message, if the variable is already declared in the script. This can increase code safety and prevent accidental overwrite of an already declared variable.\
 Aside of that, `var` has no performance impact at runtime. 
