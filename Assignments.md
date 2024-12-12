@@ -6,8 +6,10 @@ While the expression evaluation engine in scriptor is superior, we face some lim
 
 In general, you may assign any value to any variable, this all works fine, like in:
 ```js
-x = 100
-y = 2 * x + self.sprite_xoffset * ROOMCONTROLLER.camera_zoom
+self.x = 100
+self.y = 2 * x + self.sprite_xoffset * ROOMCONTROLLER.camera_zoom
+
+myvar = 25
 
 my_array = []
 my_array = [1,2,3,4]
