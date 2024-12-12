@@ -7,4 +7,4 @@ while
 next
 ```
 
-Similar to the `for` loop, the `while` loop is also 
+Similar to the `for` loop, the `while` loop is also closed by a [[next]] statement.
