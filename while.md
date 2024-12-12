@@ -2,7 +2,7 @@ Similar to the `for` loop, the `while` is also an _Entry-controlled loop_. It re
 
 ### Definition
 ```
-while 
+while <condition>[==true]
 
 next
 ```
