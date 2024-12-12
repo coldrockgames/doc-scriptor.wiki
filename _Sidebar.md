@@ -18,8 +18,8 @@
 * [[exit]]
 * Loops
     * [[do...until]]
-    * [[while]]
     * [[for]]
+    * [[while]]
     * [[next]]
     * [[break and continue]]
 * Conditionals
