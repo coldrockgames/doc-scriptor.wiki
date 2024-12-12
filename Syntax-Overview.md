@@ -16,7 +16,7 @@ To leave early, an _exit_ command is available.
 This means, no builder pattern, no multi-line statements, no { code blocks } are allowed. Every line of code must be executable on its own.
 
 ### 3. "if" requires "then"
-The keyword `then`, known from the BASIC language, has been included in the requirements of _if-statements_.
+The keyword `then`, known from the BASIC language, has been included in the requirements of _if-statements_, to separate the _condition_ block from the _action_ block.
 
 ```js
 // This is an error
