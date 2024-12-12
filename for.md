@@ -11,6 +11,8 @@ The syntax of the for loop in scriptor is the same as in the BASIC language. You
 
 The default increment is `1`.
 
+The code inside the loop is repeated until the value of the _variable_ is exact or greater (or less than, if counting down) the _end_ value.
+
 A simple count-up loop:
 ```js
 for i = 1 to 10
