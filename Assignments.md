@@ -16,10 +16,22 @@ my_struct = {}
 my_struct.my_val = 25
 ```
 
-Everything _to the right_ of the equals sign is part of the expression evaluation engine and can have any complexity you want, however, on the _left side_ of the equals sign (the receiving part) of an assignment statement, there are some limitations for arrays:
+Everything _to the right_ of the equals sign is part of the expression evaluation engine and can have any complexity you want, however, on the _left side_ of the equals sign (the receiving part) of an assignment statement, there are some limitations for array assignments.
 
 You may **not**:
 ```js
 my_array[4] = 25            // this does not work in favor of performance,
 array_set(my_array, 4, 25)  // use this instead
+```
+
+The most important gml functions for arrays are available out-of-the-box in scriptor:
+```
+array_pop
+array_push
+array_shift
+array_get
+array_set
+array_first
+array_last
+array_length
 ```
