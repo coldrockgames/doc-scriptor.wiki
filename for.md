@@ -20,3 +20,5 @@ for i = 10 to 0 step -1
     // ...
 next
 ```
+
+The [[next]] statement closes the loop code and returns to the beginning of the loop, where the exit condition is evaluated.
