@@ -1,0 +1,16 @@
+Scriptor is organized like a command shell script. As there are no functions, code blocks, constructors or other mechanics available, `goto` is an important command to control the code flow.
+
+### Definition
+```
+goto jump_label
+```
+
+A `goto` jump to a defined [[Jump Label|Jump Labels]] somewhere in your script.
+
+```
+if some_bool == false goto skip_over
+// do something if some_bool == true
+
+skip_over:
+// Execution continues here
+```
