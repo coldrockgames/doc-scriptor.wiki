@@ -4,6 +4,10 @@
 
 The syntax is close to `gml`, with a touch of good old `BASIC` and a little spice of `command shell scripting`.
 
+> [!NOTE]
+> Please note: Scriptor is not MIT Licensed and not Freeware.\
+> A `raptor Pro` License is required.
+
 ## Key Features
 * `scriptor` is **fast**. Most scripts run in a few microseconds, you won't notice much performance impact (depends on your script though).
 * Access any global variable, local variable or create private variables only in your script.
