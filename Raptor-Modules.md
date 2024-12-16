@@ -19,7 +19,6 @@ These macros are included in this module:
 #macro GAMESETTINGS			global._game_settings
 #macro SAVEGAME_SAVE_IN_PROGRESS	global.__savegame_save_in_progress
 #macro SAVEGAME_LOAD_IN_PROGRESS	global.__savegame_load_in_progress
-#macro RAPTOR_LOGGER			global.__raptor_logger
 #macro GUI_POPUP_VISIBLE		global.__popup_visible
 #macro SECRET_WORD_TRACKER		global.__secret_word_tracker
 #macro GAME_SPEED			global.__game_speed
