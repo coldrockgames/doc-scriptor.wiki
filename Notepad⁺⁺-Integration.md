@@ -8,6 +8,7 @@ Notepad++ supports custom defined languages. A UDL is such a `U`ser `D`efined `L
 * Select `Language -> User Defined Language -> Open User Defined Language Folder` from the menu
   ![image](https://github.com/user-attachments/assets/86e45726-ef00-4089-99f3-a07d1a3ba56a)
 
+* A File Explorer opens
 * Copy the downloaded xml file to this folder
 * You're ready to go! (Maybe you need to restart Notepad++ to make the language active)
 
