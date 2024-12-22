@@ -1,1 +1,17 @@
-wip
+## What is a UDL?
+Notepad++ supports custom defined languages. A UDL is such a `U`ser `D`efined `L`anguage.
+
+## How to install
+* Download the `scriptor (Dark Mode).xml` file from the bottom of this page.
+* PLEASE NOTE: As the name suggests, the syntax highlighting is optimized for _Dark Mode in Notepad++_!
+* Open Notepad++
+* Select `Language -> User Defined Language -> Open User Defined Language Folder` from the menu
+* Copy the downloaded xml file to this folder
+* You're ready to go! (Maybe you need to restart Notepad++ to make the language active)
+
+Now you can open files with the `.scriptor` extension and they will have syntax highlighting!
+
+## Download
+
+## Example
+Here is a short example script, how it looks like.
