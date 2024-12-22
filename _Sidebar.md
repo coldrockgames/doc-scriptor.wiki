@@ -1,6 +1,7 @@
 ## Getting started
 * [[Home]]
 * [[Scriptor Contents]]
+* [[Notepad++ Integration]]
 * [[Create a Script]]
 * [[Call a gml Function]]
 
