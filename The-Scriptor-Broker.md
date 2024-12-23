@@ -31,4 +31,52 @@ If the type is found _and_ a script with a name equal to the `title` of the broa
 ## What About Inheritance?
 Good question!
 
-Imagine, you have an object model like this in your game:
+Imagine, you have an object model like this in your game (the `+` Attributes are broadcasts with a script attached):
+
+```mermaid
+---
+title: Monsters
+---
+classDiagram
+    Monster --|> Normal
+    Monster --|> Elite
+    Monster --|> Boss
+
+    Normal --|> Orc
+    Normal --|> Undead
+
+    Elite --|> Orc Captain
+    Elite --|> Lich
+
+    Boss  --|> UndeadLord
+
+    Monster: +on_combat_start
+    Monster: +on_combat_end
+    Monster: +on_attack
+    Monster: +on_hit
+    Monster: +on_die
+
+    Lich: +on_life_leech
+    Lich: +on_hit
+
+    Boss: +on_combat_start
+    Boss: +on_combat_end
+    Boss: +on_hit
+
+    UndeadLord: +on_combat_start
+    UndeadLord: +on_hit
+
+```
+
+You can see, that events occur in multiple places, like the `on_hit`, which triggers for a _Monster_, a _Lich_, a _Boss_ and for the _UndeadLord_.
+
+### Inheritance Matters!
+If your game now enters combat versus the _UndeadLord_, and the player hits the boss, there are two things, that can happen now:
+* Either, only the `on_hit` of the _UndeadLord_ triggers,
+* Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord
+
+It's your choice!\
+You may mark an event as `override`, which will break the chain and only execute from this level, or you do _not_ set override, then the entire chain triggers.
+More on this in [[Scriptor Broker Event]].
+
+So, you can have it both, whatever fits better in your game.
