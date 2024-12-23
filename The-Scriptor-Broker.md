@@ -84,3 +84,10 @@ More on this in [[Scriptor Broker Event]].
 
 So, you can have it both, whatever fits better in your game.\
 You are in control, what will run, just by designing your events in the way you want them to trigger.
+
+## Create Less Objects
+Taking the inheritance and the fact, that Scriptor is a _language_, you will likely come to the point, that you need _less objects_ in your game code!
+
+You will likely end up with generic objects only (like just a `Monster` and maybe a `Boss` object in your game), because you can create scripts for everything outside of your game code. So you can set the sprite, the animations, the audio, everything related to a monster in your scripts too!
+
+This keeps your game code small. Scripting your game has many advantages.
