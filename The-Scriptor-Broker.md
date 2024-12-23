@@ -73,10 +73,11 @@ You can see, that events occur in multiple places, like the `on_hit`, which trig
 ### Inheritance Matters!
 If your game now enters combat versus the _UndeadLord_, and the player hits the boss, there are two things, that can happen now:
 * Either, only the `on_hit` of the _UndeadLord_ triggers,
-* Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord
+* Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord (in this order)
 
 It's your choice!\
 You may mark an event as `override`, which will break the chain and only execute from this level, or you do _not_ set override, then the entire chain triggers.
 More on this in [[Scriptor Broker Event]].
 
-So, you can have it both, whatever fits better in your game.
+So, you can have it both, whatever fits better in your game.\
+You are in control, what will run, just by designing your events in the way you want them to trigger.
