@@ -7,6 +7,7 @@
 
 ## Integrate in your Game
 * [[The Scriptor Broker]]
+  * [[Scriptor Broker Functions]]
 * [[Scriptor Broker Event]]
 * [[Scriptor Broker File Format]]
 
