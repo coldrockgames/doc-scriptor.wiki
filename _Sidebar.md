@@ -5,6 +5,11 @@
 * [[Create a Script]]
 * [[Call a gml Function]]
 
+## Integrate in your Game
+* [[The Scriptor Broker]]
+* [[Scriptor Broker Event]]
+* [[Scriptor Broker File Format]]
+
 ## Scriptor Syntax
 * [[Syntax Overview]]
 * [[global and self]]
