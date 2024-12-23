@@ -23,7 +23,7 @@ broker.stop();
 
 > [!NOTE]
 > The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no reason to have multiple listeners in place for this task.\
-> You can use this to "reset" the broker, if you need to, as a new instance will drop all registered scripts on all types, while the file cache stays intact.
+> But keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, it's the same as if you'd call the `clear()` method on the broker!
 
 ## How Does It Work
 Once active, the broker will catch every broadcast you send through the _raptor broadcaster_.
