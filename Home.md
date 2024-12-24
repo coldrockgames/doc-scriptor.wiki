@@ -9,17 +9,17 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
 > A `raptor Pro` License is required.
 
 ## Key Features
-* `scriptor` is **fast**. Most scripts run in a few microseconds, you won't notice much performance impact (depends on your script though).
-* Access any global variable, local variable or create private variables only in your script.
-* Call *any* function, be it a local method, a global function or even a built-in `gml` function.
+* `scriptor` is **fast**. Most scripts run in a few microseconds, you won't notice much performance impact (depends on the complexity of your script though).
+* Access global and local variables or define private variables within your script.
+* Call *any* function, whether it's a local method, a global function, or even a built-in `gml` function.
 * All major control structures of a language are available:
   * Loops: `for`, `while`, `do...until`
   * Conditions: `if`
   * Sequences: Even call chains are supported, i.e. `self.struct1.struct2.method(...)`
   * Arrays: Arrays are supported, all the most important gml-array functions are available (`array_push/pop/shift`, `array_first/last`, `array_insert/remove`...)
   * Structs: Create any struct, in your script, the owner of the script or even global
-* `#macro` support, just as you are used to from `gml`. Macro resolution is recursive.
-* `#include` support. Create global scriptor modules and `#include` them, where you need them. The include engine is also recursive, so you may include things, that include other things.
+* Includes `#macro` functionality with recursive resolution, just like in `gml`.
+* `#include` Functionality. Use `#include` to create global Scriptor modules and include them wherever needed. The engine supports recursive includes. so you may include things, that include other things.
 * `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, even the `Logger`, etc.
 
 ## How does it look like?
