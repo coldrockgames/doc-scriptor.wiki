@@ -31,6 +31,8 @@ So you can freely rebind any script to another owner, by simply specifying it, w
 ```js
 _script.run([_owner]);
 ```
+If the script hasn't been compiled yet, it will be compiled before it starts.
+
 Calling `run()` without any arguments specified will rerun the script on the current owner.\
 To run a script under a new _owner_, simply call `run(_owner)` to rebind it on-the-fly.\
 If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
@@ -39,3 +41,15 @@ If your entire script source code does not contain any access to `self.` (the ow
 You may completely ignore the owner of a script, but keep in mind, that you don't have `self.` available then.
 
 Some scripts act globally or do only things that are not bound to one specific object, so this is a valid option, but you must keep in mind, that you can't use `self`.
+
+## Update/Change the Source Code of a Script
+There may be situations, where you need to change the source code of an already compiled script (maybe based on situations or actions of the player).
+
+You do not need to create a new Scriptor instance, instead, you may update the code in the existing instance (so your pointers to the script won't break).
+
+```js
+_script.update_source_code(_new_source);
+```
+> [!NOTE]
+> This will cause a recompile when you `.run()` the script next time.\
+> `update_source_code` is also chainable, so you may as well invoke `.update_source_code(...).compile()` right now.
