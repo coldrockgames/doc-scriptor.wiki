@@ -19,8 +19,8 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
   * Arrays: Arrays are supported, all the most important gml-array functions are available (`array_push/pop/shift`, `array_first/last`, `array_insert/remove`...)
   * Structs: Create any struct, in your script, the owner of the script or even global
 * Includes `#macro` functionality with recursive resolution, just like in `gml`.
-* `#include` Functionality. Use `#include` to create global Scriptor modules and include them wherever needed. The engine supports recursive includes. so you may include things, that include other things.
-* `raptor` support. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, even the `Logger`, etc.
+* Use `#include` to create global Scriptor modules and include them wherever needed. The engine supports recursive includes. so you may include things, that include other things.
+* `raptor` integration. Scriptor comes with several raptor modules to make the most important `raptor` macros available in your script, like the `GAMECONTROLLER` or `ROOMCONTROLLER`, `GAME_SPEED`, even the `Logger`, etc.
 
 ## How does it look like?
 
