@@ -1,6 +1,6 @@
 # Welcome!
 
-`scriptor` is a powerful scripting language which runs in your game. You can create, compile and execute scripts at runtime.
+`scriptor` is a powerful scripting language designed to run seamlessly in your game. You can create, compile and execute scripts at runtime.
 
 The syntax is close to `gml`, with a touch of good old `BASIC` and a little spice of `command shell scripting`.
 
