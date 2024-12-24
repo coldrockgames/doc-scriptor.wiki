@@ -25,8 +25,8 @@ The syntax is close to `gml`, with a touch of good old `BASIC` and a little spic
 ## How does it look like?
 
 ### 1. Prepare your script
-These steps are typically done during startup of your game (loading screen).
-Each script is bound to an `_owner` object (can be a game object or a struct). This `_owner` is accessible in your script through `self.`
+These steps are typically performed during the game's startup (e.g., loading screen).
+Each script is bound to an `_owner` object (which can be a game object or a struct). This `_owner` is accessible in your script through `self.`
 ```
 var scr = new Scriptor(_owner, @"
     
@@ -39,7 +39,7 @@ if (!scr.compile())
 ```
 
 ### 2. Run it
-After you have compiled your script, you may start it any time:
+Once your script is compiled, you can run it at any time:
 ```js
 scr.run();
 ```
