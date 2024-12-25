@@ -94,10 +94,10 @@ You can control how events propagate by using the `is_override` marker:
 * **With `is_override `**: The chain is broken, and only the current level’s event executes.
 * **Without `is_override`**: The entire chain of events triggers, following the inheritance hierarchy.
 
-More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]].
+> [!NOTE]
+>More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]].
 
-So, you can have it both, whatever fits better in your game.\
-You are in control, what will run, just by designing your events in the way you want them to trigger.
+This approach gives you full control over how events behave, allowing you to design triggers that fit your game’s needs.
 
 ## Create Less Objects
 Taking the inheritance and the fact, that Scriptor is a _language_ into account, you will likely come to the point, that you need _less objects_ in your game code!
