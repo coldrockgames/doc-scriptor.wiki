@@ -1,4 +1,4 @@
-Once you have included the `gml-scriptor.yymps` file in your project, or created a new project using the `gml-raptor-pro` template, you will find a folder named `gml-scriptor` within the `_gml_raptor_packages_` directory in the asset browser:
+Once you have included the `gml-scriptor.yymps` file in your project or created a new project using the `gml-raptor-pro` template, you will find a folder named `gml-scriptor` within the `_gml_raptor_packages_` directory in the asset browser:
 
 ![image](https://github.com/user-attachments/assets/fe23e3ea-bcb6-46d1-b969-0dc4f4f22133)
 
