@@ -1,9 +1,10 @@
-Expressions are the heart of scriptor, of every language. The ability, to evaluate any combination of values together with logical operators like _And, Or, Xor_ and _Not_, as boolean expression, which always returns a `true` or `false` value, is the core functionality to allow your code to _make decisions_.
+Expressions are the foundation of scriptor and any other programming language. TThe ability to evaluate combinations of values and logical operators like  _And, Or, Xor_ and _Not_ into boolean expressions(returning `true` or `false`) is essential for enabling your code to make decisions.
 
-Scriptor contains a precedence engine and supports all common expressions, including brackets, to be evaluated.
+Scriptor includes a precedence engine and supports all common expressions, including the use of parentheses for grouping (brackets `{}`).
 
 ## Precedence Rules
-These are the precedence rules in scriptor, common to most current programming languages, in descending order.
+Scriptor follows standard operator precedence rules, similar to most modern programming languages.
+The table below outlines the precedence levels, in **descending **order:
 
 Expressions are evaluated in this order:
 
@@ -22,4 +23,4 @@ Expressions are evaluated in this order:
 As you can see in the table above, expression evaluation is by far the most complex topic of a language parser and the language design itself.
 
 > [!NOTE]
-> _Long story short:_ `Scriptor` should be able to evaluate any combination of the rules above in any complexity. This is the point, that is mastered by scriptor.
+> _Long story short:_ `Scriptor` should be able to evaluate any combination of the rules. The ability to handle complex expressions seamlessly is one of Scriptor's core strengths.
