@@ -9,7 +9,8 @@ It maps string representations of function names to their respective GML functio
 
 ### Adding New Functions
 The `ScriptorGml` script includes a set of commonly used GML functions. However, this list is not exhaustive. If you need additional functions, you can easily extend the list by adding them to the script.
-Make sure, that your text-representation contains the `gml_` prefix, otherwise scriptor will not find the function!
+> [!NOTE]
+> Make sure the string representation of your function includes the `gml` prefix. Without this prefix, Scriptor will not recognize the function.
 
 Here is the content of `ScriptoGml` at the time of writing this documentation:
 ```js
