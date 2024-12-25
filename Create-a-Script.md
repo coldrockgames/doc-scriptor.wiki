@@ -41,9 +41,9 @@ You can choose to ignore the owner of a script entirely, but in doing so, you lo
 This is suitable for scripts that act globally or perform tasks not tied to a specific object. Just keep in mind that any references to `self.` in such scripts will not work.
 
 ## Update/Change the Source Code of a Script
-There may be situations, where you need to change the source code of an already compiled script (maybe based on situations or actions of the player).
+In certain scenarios, you might need to modify the source code of an already compiled script (e.g., based on player actions or dynamic game situations).
 
-You do not need to create a new Scriptor instance, instead, you may update the code in the existing instance (so your pointers to the script won't break).
+You don’t need to create a new `scriptor` instance; instead instead, update the code in the existing instance (so your pointers to the script won't break).
 
 ```js
 _script.update_source_code(_new_source);
