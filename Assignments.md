@@ -44,8 +44,8 @@ Instead of direct indexing, use the `array_set` function:
 ```js
 array_set(my_array, 4, 25)  
 ```
-
-The most important gml functions for arrays are available out-of-the-box in scriptor:
+## Built-In Array Functions
+Scriptor provides the most important GML array functions out-of-the-box for managing arrays:
 ```
 array_pop
 array_push
@@ -56,3 +56,6 @@ array_first
 array_last
 array_length
 ```
+
+These functions allow for flexible and performant array manipulation without compromising the efficiency of the parser.
+
