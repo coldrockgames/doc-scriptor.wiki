@@ -5,7 +5,7 @@ Modules are passive pieces of code and do not require compilation or execution w
 Modules do not have an _owner_ until they are included in a script. At that point, they inherit the _owner_ of the script they are `#include`d in.
 
 ## How to Create a Module  
-To create a module, use the `scriptor_add_module(...)` function (see [Module Functions](https://github.com/coldrockgames/doc-scriptor/wiki/Module-Functions#managing-your-modules) instead of `new Scriptor(...)`, which you would do, when you create a script.
+To create a module, use the `scriptor_add_module(...)` function (see [Module Functions](https://github.com/coldrockgames/doc-scriptor/wiki/Module-Functions#managing-your-modules)) instead of `new Scriptor(...)`, which you would do, when you create a script.
 
 ### Example: Creating a Module 
 
