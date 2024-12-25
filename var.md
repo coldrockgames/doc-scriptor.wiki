@@ -35,7 +35,7 @@ var myarray = [1,2,3,4]
 var myarray = ["Hello", "World", self.text]
 ```
 ### Structs:
-Unlike arrays, you cannot initialize struct members directly during declaration.
+Unlike arrays, you cannot initialize struct members directly during declaration.  
 **Invalid Example:**
 ```js
 var mystruct = { x:255, y:200 }   // This is an error
