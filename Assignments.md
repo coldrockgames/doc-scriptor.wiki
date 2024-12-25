@@ -1,29 +1,48 @@
-An assignment statement is one, that sets a value on a _target_.
+An assignment statement is any operation that assigns a value to a _target_.
 
-This can be a variable, like in `var x = 25` or the evaluation of a complex expression like `alive = (enemy.hp > 0 || enemy.immortal)`. In all cases, an assigment statement is defined as one, that has an equals sign `=` as its second word.
+This can range from a simple variable assignment, such as var x = 25, to more complex expressions like `alive = (enemy.hp > 0 || enemy.immortal)`. In all cases, an assignment statement is characterized by the presence of an equals sign `=` as its second word.
 
 While the expression evaluation engine in scriptor is superior, we face some limitations on assignments in favor to parser complexity and performance.
 
-In general, you may assign any value to any variable, this all works fine, like in:
+## General Rules
+Scriptor allows you to assign any value to a variable, supporting simple and complex expressions. Examples of valid assignments include:
+
 ```js
+// Assigning values to variables
 self.x = 100
 self.y = 2 * x + self.sprite_xoffset * ROOMCONTROLLER.camera_zoom
 
+// Variable assignments
 myvar = 25
 
+// Array assignments
 my_array = []
 my_array = [1,2,3,4]
 
+// Struct assignments
 my_struct = {}
 my_struct.my_val = 25
 ```
 
-Everything _to the right_ of the equals sign is part of the expression evaluation engine and can have any complexity you want, however, on the _left side_ of the equals sign (the receiving part) of an assignment statement, there are some limitations for array assignments.
+## Expression Evaluation in Assignments
 
-You may **not**:
+Everything on the _right-hand side_ of the equals sign `=` is processed by Scriptor's expression evaluation engine, allowing for highly complex expressions.
+
+However, there are limitations on the _left-hand side_ (the receiving part) when it comes to array assignments.
+
+## Limitations for Array Assignments
+You cannot directly assign a value to a specific index of an array using the bracket notation `[]`. This is a deliberate restriction to prioritize performance and reduce parser complexity.
+
+### Invalid Example:
+
 ```js
-my_array[4] = 25            // this does not work in favor of performance,
-array_set(my_array, 4, 25)  // use this instead
+my_array[4] = 25            // This does NOT work 
+```
+### Valid Alternative:
+Instead of direct indexing, use the `array_set` function:
+
+```js
+array_set(my_array, 4, 25)  
 ```
 
 The most important gml functions for arrays are available out-of-the-box in scriptor:
