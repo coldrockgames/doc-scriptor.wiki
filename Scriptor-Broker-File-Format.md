@@ -62,3 +62,5 @@ In most games, you don't need to modify these settings and they are quite self-e
 The default folder for your script files is `scripts` and is placed at the root level of your _included files_ in GameMaker. You may change this value to anything you want, but make sure, the string ends with a `/` slash character.
 
 If you want to place your scripts directly in the root folder of your _included files_ (what I _do NOT recommend!_), you may set this to an empty string `""`.
+
+You can also see, that the file extension changes in the _release_ configuration. With `raptor-pro`, you also acquired a license to the `raptor-json-compiler`, which will encrypt your script files' source code in release configuration, so nobody can tinker with them in your game when published.
