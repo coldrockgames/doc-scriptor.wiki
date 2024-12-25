@@ -8,19 +8,19 @@ However, it has no performance impact at runtime.
 var <variable_name> = [value|expression|initializer]
 ```
 ### Examples:
-1. Declaration with a value:
+1. **Declaration with a value:**
 ```js
 var myvar = 25    
 ```
-2. Declaration with an expression:
+2. **Declaration with an expression:**
 ```js
 var myvar = self.x + self.sprite_width / 2   
 ```
-3. Declaration with an array initializer:
+3. **Declaration with an array initializer:**
 ```js
 var myvar = []   
 ```
-4. Declaration with a struct initializer:
+4. **Declaration with a struct initializer:**
 ```js
 var myvar = {}   
 ```
