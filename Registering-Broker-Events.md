@@ -45,3 +45,8 @@ broker.load_configuration_async(_filename);
 ```
 
 This function reads a configuration file asynchronously and also supports the builder pattern, so you can catch the completion of the loading process in the same way, as shown above at _register_file_async_.
+
+## Best Practices: 
+* For Small Projects: Use `register_script` or `register_file_async` for simple setups or during development.
+* For Large Projects: Prefer using a configuration file to manage events and scripts in a centralized and scalable way.
+
