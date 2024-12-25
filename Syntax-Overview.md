@@ -7,8 +7,8 @@ This led to these _general syntax concepts_.
 ## General Syntax Concepts
 
 ### 1. You write a _script_, not a _program_
-* A scriptor script executes line by line, from top to bottom, like a command shell script.\
-* The syntax does not support functions, classes, or constructors.\
+* A scriptor script executes line by line, from top to bottom, like a command shell script.
+* The syntax does not support functions, classes, or constructors.
 * Flow control is provided through:
      * Loops (`for`, `while`, `do...until`
      * Conditional `if` statements
