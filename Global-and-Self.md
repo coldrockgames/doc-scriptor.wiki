@@ -43,8 +43,10 @@ The owner scope allows you to access, modify, create, and delete variables withi
 ```js
 // If the owner is a game object, this will move the object by 100 pixels in x
 self.x += 100
+
 // Call a method on the owner
 self.some_method(1,2,3)
+
 // Create a new variable in the owner
 self.new_var = 42
 ```
