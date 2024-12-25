@@ -44,7 +44,7 @@ If the type is found _and_ a script with a name equal to the `title` of the broa
 ## What About Inheritance?
 Good question!
 
-Imagine, you have an object model like this in your game (the `+` Attributes are broadcasts with a script attached):
+Imagine, you have an object model like this in your game (the `+` attributes represent broadcasts with attached scripts):
 
 ```mermaid
 ---
@@ -84,7 +84,7 @@ classDiagram
 You can see, that events occur in multiple places, like the `on_hit`, which triggers for a _Monster_, a _Lich_, a _Boss_ and for the _UndeadLord_.
 
 ### Inheritance Matters!
-If your game now enters combat versus the _UndeadLord_, and the player hits the boss, there are two things, that can happen now:
+If your game enters combat against the _UndeadLord_, and the player lands a hit, there are two possible outcomes:
 * Either, only the `on_hit` of the _UndeadLord_ triggers,
 * Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord (in this order)
 
