@@ -1,7 +1,7 @@
-The keyword `var` is optional for the declaration of a script variable.
+The `var` keyword in Scriptor is **optional ** when declaring a script variable.
 
-If you use it, you can receive an error message, if the variable is already declared in the script. This can increase code safety and prevent accidental overwrite of an already declared variable.\
-Aside of that, `var` has no performance impact at runtime. 
+Using var offers additional safeguards, such as raising an error if the variable has already been declared in the script. This helps improve code safety by preventing accidental overwrites.\
+However, it has no performance impact at runtime.
 
 ### Definition
 ```
