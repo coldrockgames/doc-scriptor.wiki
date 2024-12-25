@@ -43,7 +43,7 @@ This is suitable for scripts that act globally or perform tasks not tied to a sp
 ## Update/Change the Source Code of a Script
 In certain scenarios, you might need to modify the source code of an already compiled script (e.g., based on player actions or dynamic game situations).
 
-You don’t need to create a new `scriptor` instance; instead instead, update the code in the existing instance (so your pointers to the script won't break).
+You don’t need to create a new `scriptor` instance; instead, update the code in the existing instance (so your pointers to the script won't break).
 
 ```js
 _script.update_source_code(_new_source);
