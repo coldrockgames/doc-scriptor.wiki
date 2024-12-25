@@ -12,7 +12,9 @@ continue
 
 ### `break`
 * Exits the loop immediately, bypassing the exit condition.
-* The script resumes execution at the first line after the loop.
+* The script resumes execution at the first line after the loop.  
+
+**Example:**
 ```js
 for i = 1 to 10
     if i == 5 break
@@ -23,6 +25,8 @@ next
 ### `continue` 
 * Skips the remaining code in the current iteration.
 * Immediately jumps back to the beginning of the loop to reevaluate the exit condition.
+
+**Example:**
 ```js
 for i = 1 to 10
     if i % 2 == 0 continue
