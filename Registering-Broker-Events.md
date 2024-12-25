@@ -39,10 +39,9 @@ broker.register_file_async(mytype, "mybroadcast", "myevent.scriptor")
 ## 2. Register them all-at-once through a config file
 In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker at once by calling
 ```js
-/// @func	configure_from(_filename)
 /// @desc	Configure multiple events and scripts through a configuration file
-///			in .json format, which holds all event definitions in one place.
-broker.configure_from_async(_filename);
+///		in .json format, which holds all event definitions in one place.
+broker.load_configuration_async(_filename);
 ```
 
 This function reads a configuration file asynchronously and also supports the builder pattern, so you can catch the completion of the loading process in the same way, as shown above at _register_file_async_.
