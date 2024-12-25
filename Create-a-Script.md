@@ -32,7 +32,8 @@ _script.run([_owner]);
 
 * Calling `run()` without arguments re-executes the script on the current owner.\
 * To rebind the script to a new owner, call `run(_owner)`.\
-If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
+> [!NOTE]
+> If your script doesn’t reference `self.` (the owner), no rebinding is necessary
 
 ## Running a script without an owner
 You may completely ignore the owner of a script, but keep in mind, that you don't have `self.` available then.
