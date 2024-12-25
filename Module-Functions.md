@@ -3,7 +3,7 @@ Modules in Scriptor operate outside of individual scripts and become globally av
 ## What is a Module?
 In short terms, a module _is any script or part of a script that you want to reuse_.
 
-Including a module in your script works similarly to the `event_inherited()` function of gml. However, it is not a traditional _function call_.Instead, the source code of the base event will be copied at the position, where `event_inherited()` resides.
+Including a module in your script works similarly to the `event_inherited()` function of gml. However, it is not a traditional _function call_ .Instead, the source code of the base event will be copied at the position, where `event_inherited()` resides.
 
 ### Key Advantages:
 **1. Performance Efficiency**:  
