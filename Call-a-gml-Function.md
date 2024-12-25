@@ -12,18 +12,16 @@ The `ScriptorGml` script includes a set of commonly used GML functions. However,
 > [!NOTE]
 > Make sure the string representation of your function includes the `gml` prefix. Without this prefix, Scriptor will not recognize the function.
 
-Here is the content of `ScriptoGml` at the time of writing this documentation:
+Here's the content of `ScriptorGml` at the time of writing this documentation:
 ```js
 /*
     Creates an array with all supported native gml functions in scriptor.
-	To use a new function, simply add its name to the list.
-	PLEASE KEEP THIS LIST SORTED ALPHABETICALLY!
-	It's easier to find specific entries then.
+        To add a new function, simply include it in the list below.
 	
-	You MUST specify a "gml_" prefix in the string version, otherwise
-	scriptor can not find the function.
-	In your script code, you call it by its original name
-	(i.e. you call "array_push(...)" and NOT "gml_array_push(...)"!
+      IMPORTANT:
+    - KEEP THIS LIST SORTED ALPHABETICALLY to make it easier to find entries.
+    - USE the "gml_" prefix in the string keys. In your scripts, call functions by their original names (e.g., `array_push(...)`, NOT 
+      `gml_array_push(...)`).
 */
 
 function ScriptorGmlExecutor() {
