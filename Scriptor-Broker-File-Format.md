@@ -28,10 +28,13 @@ Here’s an example of how the configuration for the object model in [[The Scrip
     },
 }
 ```
-The structure is very simple:
-* The root level objects are named exactly as your ingame-objects' names. ScriptorBroker hooks on the type name of your objects, this is what it compares, when it catches a broadcast and examines the _sender_ of the broadcast.
-* Each of those objects holds a list of "events". These are the names of your broadcasts (the broadcasts' _title_ field) and are also compared by the broker, when it catches a broadcast.
-* Each of those event definitions hold a simple structure, containing an `"is_override"` bool value and the name of the `"script_file"` to execute.
+## File Structure Explained
+**1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The ScriptorBroker compares these names with the broadcast sender's type.
+**2. Events**: Each object contains a list of events (e.g., on_combat_start, on_hit) that match the broadcast titles. The broker triggers scripts based on these event names.
+**3. Event Definitions**: Each event includes:
+* `"is_override"`: A boolean value that determines if the event overrides inherited events.
+* `"script_file"`: The name of the script file to execute.
+
 
 ## Where Shall I Place My Script Files?
 Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
