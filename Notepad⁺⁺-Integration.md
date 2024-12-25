@@ -15,7 +15,7 @@ Notepad++ supports **custom-defined languages** also known as User Defined Langu
 Now you can open files with the `.scriptor` extension and they will have syntax highlighting!
 
 ## Download
-Download the file from the repository [here](https://github.com/coldrockgames/doc-scriptor/tree/main/UDL) or use this [direct link](https://raw.githubusercontent.com/coldrockgames/doc-scriptor/refs/heads/main/UDL/scriptor%20(Dark%20Mode).xml) (raw file link, use "Save As..." in your browser.
+Download the file from the repository [here](https://github.com/coldrockgames/doc-scriptor/tree/main/UDL) or use this [direct link](https://raw.githubusercontent.com/coldrockgames/doc-scriptor/refs/heads/main/UDL/scriptor%20(Dark%20Mode).xml) (raw file link, use "Save As..." in your browser).
 ## Example
 Below is a short example of how a script will look like:
 
