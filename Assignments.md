@@ -5,7 +5,8 @@ This can range from a simple variable assignment, such as var x = 25, to more co
 While the expression evaluation engine in scriptor is superior, we face some limitations on assignments in favor to parser complexity and performance.
 
 ## General Rules
-Scriptor allows you to assign any value to a variable, supporting simple and complex expressions. Examples of valid assignments include:
+Scriptor allows you to assign any value to a variable, supporting simple and complex expressions.
+For Example:
 
 ```js
 // Assigning values to variables
@@ -38,7 +39,7 @@ You cannot directly assign a value to a specific index of an array using the bra
 ```js
 my_array[4] = 25            // This does NOT work 
 ```
-### Valid Alternative:
+### Valid Example:
 Instead of direct indexing, use the `array_set` function:
 
 ```js
