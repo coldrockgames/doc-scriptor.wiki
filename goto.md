@@ -1,11 +1,11 @@
-Scriptor is organized like a command shell script. As there are no functions, code blocks, constructors or other mechanics available, `goto` is an important command to control the code flow.
+Scriptor is structured like a command shell script. Since there are no functions, code blocks, constructors or other advanced control mechanisms, the `goto` command plays an important role in managing code flow.
 
 ### Definition
 ```
 goto <jump_label>
 ```
 
-A `goto` jumps to a defined [[Jump Label|Jump Labels]] somewhere in your script and continues execution there.
+A `goto` jumps to a defined [[Jump Label|Jump Labels]] elsewhere in your script and continues execution there.
 
 ```js
 if some_bool == false goto skip_over
