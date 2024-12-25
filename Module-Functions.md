@@ -9,7 +9,7 @@ Including a module in your script works similarly to the `event_inherited()` fun
 **1. Performance Efficiency**:  
 Unlike deep inheritance structures in GML, where constructor chains might reduce performance, module inclusion incurs no runtime cost. Regardless of how complex your inheritance hierarchy is, the event code remains a single function without nested calls.  
 
-**2: Compile-Time Inclusion:**  
+**2. Compile-Time Inclusion:**  
 The `#include` statement works at compile time, meaning the module's code is inserted directly into the script during compilation. This ensures seamless rebinding and recompilation.
 
 ## Syntax: Including a Module
