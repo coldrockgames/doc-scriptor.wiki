@@ -21,7 +21,6 @@ In this example:
 ## Using the Module
 Once created, the module can be included in any script using `#include`. For example:
 
-It can now be used like:
 ```js
 #include roll_dice
 
