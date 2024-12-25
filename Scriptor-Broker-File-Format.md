@@ -41,13 +41,13 @@ Similar to other `raptor` modules, the _scriptor_ language has its' own configur
 Scriptor only needs a few configuration keys to work.
 
 The default configuration file looks like this:
-```js
+```c
 /*
     Configuration values for the Scriptor language
 */
 
 // The file extension for scriptor scripts
-#macro		   SCRIPTOR_EXTENSION		".scriptor"
+#macro         SCRIPTOR_EXTENSION		".scriptor"
 #macro release:SCRIPTOR_EXTENSION		".scx"
 
 // A sub folder in your working_directory (included files)
