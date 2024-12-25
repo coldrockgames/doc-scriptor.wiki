@@ -93,6 +93,6 @@ You are in control, what will run, just by designing your events in the way you 
 ## Create Less Objects
 Taking the inheritance and the fact, that Scriptor is a _language_ into account, you will likely come to the point, that you need _less objects_ in your game code!
 
-You will probably end up with only generic objects (e.g. only one 'monster' and maybe one 'boss' object in your game), because you can create different types of objects with scripts outside your game code. Which means that you can set the sprites, the animations, the audio and everything that has to do with a monster in your scripts too!
+You will probably end up with generic objects only (e.g. only one 'monster' and maybe one 'boss' object in your game), because you can create different types of objects with scripts outside your game code. Which means that you can set the sprites, the animations, the audio and everything that has to do with a monster in your scripts too!
 
 This keeps your game code small and at the same time offers you many new advantages.
