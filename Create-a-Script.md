@@ -6,7 +6,8 @@ var _script = new Scriptor(_name, _script_source_code, [_owner]);
 
 Each script can be bound to an `owner`  at the time of creation (or rebound later during execution, see below). The owner can be any struct, class, or game object.  Within the script, the owner is accessible as `self.`, meaning the script behaves as if it were "a part of the owner".
 
-Tip: Assign a meaningful name to your script to make it easier to identify where compile-time or runtime errors occur.
+> [!TIP]
+> Assign a meaningful name to your script to make it easier to identify where compile-time or runtime errors occur.
 
 By default, a script is **not automatically compiled** when created. However, you can compile it immediately by calling `.compile()` on the constructor. This is a builder function and returns `self`, allowing for create-and-compile in one step:
 
