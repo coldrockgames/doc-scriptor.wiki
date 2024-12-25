@@ -32,8 +32,8 @@ Here’s an example of how the configuration for the object model in [[The Scrip
 **1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The ScriptorBroker compares these names with the broadcast sender's type.
 **2. Events**: Each object contains a list of events (e.g., on_combat_start, on_hit) that match the broadcast titles. The broker triggers scripts based on these event names.
 **3. Event Definitions**: Each event includes:
-* `"is_override"`: A boolean value that determines if the event overrides inherited events.
-* `"script_file"`: The name of the script file to execute.
+* `is_override`: A boolean value that determines if the event overrides inherited events.
+* `script_file`: The name of the script file to execute.
 
 
 ## Where Shall I Place My Script Files?
