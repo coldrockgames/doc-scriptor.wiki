@@ -20,7 +20,6 @@ In this example:
 
 ## Using the Module
 Once created, the module can be included in any script using `#include`.  
-For example:
 
 ```js
 #include roll_dice
