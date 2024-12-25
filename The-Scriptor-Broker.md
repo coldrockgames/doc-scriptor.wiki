@@ -40,8 +40,22 @@ You have two options to initialize/connect your ingame-broadcasts to the scripts
 
 **1. Register them manually**
 
-**2. Register them all-at-once through a config file**
-In a bigger game project, this will be your preferred way. 
+**2. Register them all-at-once through a config file**\
+In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker by calling
+```js
+/// @func	configure_from(_filename)
+/// @desc	Configure multiple events and scripts through a configuration file
+///			in .json format, which holds all event definitions in one place.
+broker.configure_from_async(_filename);
+```
+
+This function reads a configuration file asynchronously and return the _async worker_, so you may catch the moment, when the file is loaded by doing something like this:
+```js
+broker.configure_from_async(_filename)
+.on_finished(function(file_contents) {
+    // Do whatever you want to do
+});
+```
 
 ## What About Inheritance?
 Good question!
