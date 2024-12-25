@@ -31,5 +31,5 @@ This is, how the event configuration of the object model shown in [[The Scriptor
 ```
 The structure is very simple:
 * The root level objects are named exactly as your ingame-objects' names. ScriptorBroker hooks on the type name of your objects, this is what it compares, when it catches a broadcast and examines the _sender_ of the broadcast.
-* Each of those objects holds a list of "events". These are the names of your broadcasts and are also compared by the broker, when it catches a broadcast.
+* Each of those objects holds a list of "events". These are the names of your broadcasts (the broadcasts' _title_ field) and are also compared by the broker, when it catches a broadcast.
 * Each of those event definitions hold a simple structure, containing an `"is_override"` bool value and the name of the `"script_file"` to execute.
