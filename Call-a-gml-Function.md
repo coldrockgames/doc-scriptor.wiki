@@ -20,8 +20,8 @@ Here's the content of `ScriptorGml` at the time of writing this documentation:
 	
       IMPORTANT:
     - KEEP THIS LIST SORTED ALPHABETICALLY to make it easier to find entries.
-    - USE the "gml_" prefix in the string keys. In your scripts, call functions by their original names (e.g., `array_push(...)`, NOT 
-      `gml_array_push(...)`).
+    - USE the "gml_" prefix in the string keys. In your scripts, call functions 
+      by their original names (e.g., `array_push(...)`, NOT `gml_array_push(...)`).
 */
 
 function ScriptorGmlExecutor() {
