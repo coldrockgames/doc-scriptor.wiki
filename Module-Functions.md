@@ -24,19 +24,21 @@ The `#include´ statement places the content of the specified module exactly at 
 ## Managing Your Modules
 Modules are managed using global functions, eliminating the need for instantiating classes. Below are the available functions for working with modules:
 
-
+### Adding a Module
 ```js
 /// @func scriptor_add_module(_name, _source_code)
 /// @desc If a module with the specified name already exists, it is overwritten
 function scriptor_add_module(_name, _source_code) {
 ```
 
+### Removing a Module
 ```js
 /// @func scriptor_remove_module(_name)
 /// @desc Delete a module. If the specified module does not exist, this is silently ignored
 function scriptor_remove_module(_name) {
 ```
 
+### Checking Module Existence
 ```js
 /// @func scriptor_module_exists(_name)
 /// @desc Query existance of a module. Returns bool.
