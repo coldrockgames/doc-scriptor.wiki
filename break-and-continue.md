@@ -20,8 +20,7 @@ for i = 1 to 10
     if i == 5 break
     // Loop ends when i equals 5
 next
-```
-
+```  
 
 ### `continue` 
 * Skips the remaining code in the current iteration.
