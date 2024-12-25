@@ -1,6 +1,6 @@
 Aside of the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], you have two options to initialize/connect your ingame-broadcasts to the scripts, you want to launch.
 
-## 1. Register them manually
+## 1. Register Them Manually
 These functions work on a per-script basis, meaning, you need to call them for each single event registration.
 
 ### register_script
@@ -36,7 +36,7 @@ broker.register_file_async(mytype, "mybroadcast", "myevent.scriptor")
 });
 ```
 
-## 2. Register them all-at-once through a config file
+## 2. Register Them All-At-Once Through a Config File
 In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker at once by calling
 ```js
 /// @desc	Configure multiple events and scripts through a configuration file
