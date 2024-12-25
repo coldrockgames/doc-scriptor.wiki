@@ -3,16 +3,26 @@ The `var` keyword in Scriptor is **optional ** when declaring a script variable.
 Using var offers additional safeguards, such as raising an error if the variable has already been declared in the script. This helps improve code safety by preventing accidental overwrites.\
 However, it has no performance impact at runtime.
 
-### Syntax
+## Syntax
 ```
 var <variable_name> = [value|expression|initializer]
 ```
-
+### Examples:
+1. Declaration with a value:
 ```js
-var myvar = 25    // declaration with a value
-var myvar = self.x + self.sprite_width / 2   // declaration with expression
-var myvar = []    // Declaration with array initializer
-var myvar = {}    // Declaration with struct initializer
+var myvar = 25    
+```
+2. Declaration with an expression:
+```js
+var myvar = self.x + self.sprite_width / 2   
+```
+3. Declaration with an array initializer:
+```js
+var myvar = []   
+```
+4. Declaration with a struct initializer:
+```js
+var myvar = {}   
 ```
 
 ### Initializers
