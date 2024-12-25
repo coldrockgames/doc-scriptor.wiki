@@ -35,6 +35,14 @@ It looks at the `from` field of the broadcast (the _sender_), gets its type, and
 
 If the type is found _and_ a script with a name equal to the `title` of the broadcast exists, this script is now started with a dynamic _rebind_ to the sender of the broadcast as owner of the script. So, if your script uses the `self.` keyword, it will access the sender of the broadcast.
 
+## Registering Scripts and Events to the Broker
+You have two options to initialize/connect your ingame-broadcasts to the scripts, you want to launch:
+
+**1. Register them manually**
+
+**2. Register them all-at-once through a config file**
+In a bigger game project, this will be your preferred way. 
+
 ## What About Inheritance?
 Good question!
 
