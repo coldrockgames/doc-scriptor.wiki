@@ -1,6 +1,6 @@
 There are, at the time of writing this documentation, two modules included in scriptor, which you can `#include` in your scripts, if you need them.
 
-## raptor
+## `raptor` Module
 ```js
 #include raptor
 ```
@@ -11,7 +11,8 @@ This module provides access to the most important macros and global variables fr
 * `GAMECONTROLLER` 
 * `GAME_SPEED`
 
-These macros are included in this module:
+### Included Macros:
+Here is a list of all macros available in the `raptor` module:
 ```js
 #macro GAMESTARTER			global.__gamestarter
 #macro GAMECONTROLLER			global.__game_controller
@@ -58,13 +59,14 @@ These macros are included in this module:
 #macro GAME_VERSION_BUILD		global.__game_version_build	
 ```
 
-## raptor_logger
+## `raptor_logger` Module
 ```js
 #include raptor_logger
 ```
 
-Include this module to have the full raptor logging capabilities available in your script. Especially during development, this is a very helpful module.
+This module provides full logging capabilities from `raptor`, making it especially useful during development for debugging and tracking script behavior.
 
+**Included Macros:**
 ```js
 #macro RAPTOR_LOGGER	global.__raptor_logger
 
