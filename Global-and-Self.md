@@ -10,7 +10,7 @@ Script variables are **local ** to the script and are automatically deleted when
 
 ### Advantages of Using `var`
 
-* Declaring a variable with var raises an error if the variable already exists, preventing accidental overwrites.
+* Declaring a variable with `var` raises an error if the variable already exists, preventing accidental overwrites.
 * This helps maintain clean and error-free code, especially in complex scripts.
 
 These examples create script variables:
@@ -29,12 +29,12 @@ myvar = [0,1,2,3]
 array_push(myvar, 4,5,6)
 ```
 
-## Owner Scope (self)
+## Owner Scope (`self`)
 
 The owner scope allows you to access, modify, create, and delete variables within the object or instance bound to the script. You can also call the owner's methods.
 
 ### How to Use
-* Prefix commands with self. to reference the owner.
+* Prefix commands with `self.` to reference the owner.
 * All operations are redirected to the owner's variables and methods.
 
 
@@ -49,13 +49,18 @@ self.some_method(1,2,3)
 self.new_var = 42
 ```
 
-### global scope
-This is treated identically to what you are used to from gml.
+## Global Scope(.global)
 
-Just prefix your command with `global.` to access, read, write and create global variables in the game.
+The global scope behaves as it does in GML, providing access to global variables and functions.
+
+### How to Use
+* Prefix commands with `global.` to read, write, or create global variables.
+
 
 ```js
+// Set a global variable
 global.some_var = 100
 
+// Use a global variable in a conditional statement
 if !global.game_running exit
 ```
