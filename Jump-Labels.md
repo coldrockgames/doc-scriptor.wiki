@@ -1,8 +1,10 @@
-To overcome some of the single line limitations, `goto` is a valid way of navigating and controlling code flow in scriptor, as it is in command shell scripts.
+To address some of the single-line limitations in Scriptor, the `goto` command provides a valid way to navigate and control code flow, similar to command shell scripts.
 
-The `goto` command requires a target, and these targets are set by using _jump labels_.
+## Using `goto` and Jump Labels
+The `goto` command requires a target, which is defined using _jump labels_.
 
-A jump label is any word (without spaces) that ends with a colon `:`
+### What is a Jump Label?
+A jump label is any word (without spaces) followed by a colon `:`
 
 Here is an example:
 ```js
