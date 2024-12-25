@@ -22,18 +22,16 @@ It is recommended to bulk-create and compile your scripts during game startup, s
 * **Implementation**: Compile your scripts during game startup and simply call .run() when needed during gameplay.
 
 ## Rebinding the Owner
-When you create a game with lots of objects of the same kind, like Bullets or Cards or NPCs, which are all three typical consumers of scripts, you will find it ineffective, to create hundreds of copies of the same script and also compile them hundreds of times.
-
-Scripts run in sync, meaning, in one single frame, as any other function does. Therefore, only one script can run at any time.
-So you can freely rebind any script to another owner, by simply specifying it, when you call the `run()` method:
+In games with many similar objects (e.g., bullets, cards, NPCs), creating and compiling hundreds of identical scripts can be inefficient.
+Scripts execute synchronously within a single frame, like regular functions. Therefore, you can rebind a script to a new owner dynamically by specifying the owner when calling the `run()` method:
 
 ```js
 _script.run([_owner]);
 ```
-If the script hasn't been compiled yet, it will be compiled before it starts.
+* If the script hasn’t been compiled yet, it will be compiled before execution.
 
-Calling `run()` without any arguments specified will rerun the script on the current owner.\
-To run a script under a new _owner_, simply call `run(_owner)` to rebind it on-the-fly.\
+* Calling `run()` without arguments re-executes the script on the current owner.\
+To rebind the script to a new owner, call `run(_owner)`.\
 If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
 
 ## Running a script without an owner
