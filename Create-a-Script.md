@@ -51,7 +51,3 @@ _script.update_source_code(_new_source);
 > [!NOTE]
 > * This method triggers a recompile the next time the script is executed with `.run()`.\
 > * The `update_source_code` method is chainable, so you can call it along with `.update_source_code(...).compile()` immediately:
-
-```js
-_script.update_source_code(_new_source).compile();
-```
