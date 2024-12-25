@@ -82,9 +82,10 @@ If your game now enters combat versus the _UndeadLord_, and the player hits the 
 * Either, only the `on_hit` of the _UndeadLord_ triggers,
 * Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord (in this order)
 
+### Overriding Base Event Definitions
 It's your choice!\
-You may mark an event as `override`, which will break the chain and only execute from this level, or you do _not_ set override, then the entire chain triggers.
-More on this in [[Scriptor Broker Event]].
+You may mark an event as `is_override`, which will break the chain and only execute from this level, or you do _not_ set override, then the entire chain triggers.
+More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]].
 
 So, you can have it both, whatever fits better in your game.\
 You are in control, what will run, just by designing your events in the way you want them to trigger.
