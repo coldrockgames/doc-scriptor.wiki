@@ -3,11 +3,12 @@ GameMaker lacks functionality to directly call built-in functions using their na
 
 For example, if you want to call functions like `array_push` or `asset_get_index` in a `Scriptor` script, this translation dictionary bridges the gap.
 
-## ScriptorGml
-This script, located directly in the `gml-scriptor` folder of your project, is exactly that: A translation dictionary.
+## ScriptorGml: The Translation Dictionary
+The `ScriptorGml` script, located in the `gml-scriptor` folder of your project, serves as this translation dictionary.
+It maps string representations of function names to their respective GML functions.
 
-Currently, there is a set of gml-functions included in this class, which are likely to be used by scripts. However, this list is far from complete! If you need to add another built-in function to be used, simply add it in this class, the syntax is straightforward and does not need explanation:
-
+### Adding New Functions
+The `ScriptorGml` script includes a set of commonly used GML functions. However, this list is not exhaustive. If you need additional functions, you can easily extend the list by adding them to the script.
 Make sure, that your text-representation contains the `gml_` prefix, otherwise scriptor will not find the function!
 
 Here is the content of `ScriptoGml` at the time of writing this documentation:
