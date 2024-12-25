@@ -1,13 +1,22 @@
-Modules operate outside of scripts, they are globally available, once added.
+Modules in Scriptor operate outside of individual scripts and become globally available once added. They provide a flexible way to reuse code efficiently across your project.
 
 ## What is a Module?
-In short terms, a module _is any script or part of a script, you like_.
+In short terms, a module _is any script or part of a script that you want to reuse_.
 
-Including a module in your script works identically to the `event_inherited()` function of gml. It is not really a _function call_, instead, the source code of the base event will be copied at the position, where `event_inherited()` resides.
+Including a module in your script works similarly to the `event_inherited()` function of gml. However, it is not a traditional _function call_.Instead, the source code of the base event will be copied at the position, where `event_inherited()` resides.
 
-This is a big advantage in gml, as deeper inheritance structures do not cost performance due to long constructor-chains, that need to be called and resolved. No matter, how deep you inherit, your event code is always only one function, without any nested calls.
+### Key Advantages:
+**1. Performance Efficiency**:  
+Unlike deep inheritance structures in GML, where constructor chains might reduce performance, module inclusion incurs no runtime cost. Regardless of how complex your inheritance hierarchy is, the event code remains a single function without nested calls.
+**2: Compile-Time Inclusion:**  
+The `#include` statement works at compile time, meaning the module's code is inserted directly into the script during compilation. This ensures seamless rebinding and recompilation.
 
-The `#include` statemend works exactly in the same way, so you may put any single line of code or a full animation sequence into a module. When you write `#include your_module`, the code of this module will be placed exactly at this position. This happens at compile time, not at runtime, so rebinding and recompile work seemlessly.
+## Syntax: Including a Module
+
+The `#include statement` places the content of the specified module exactly at its location in the script. You can include anything, from a single line of code to an entire sequence, as a module.
+```js
+#include your_module
+```
 
 ## Managing Your Modules
 To work with modules, there is no class needed to be instantiated, you can manage the modules through a group of _global functions_.
