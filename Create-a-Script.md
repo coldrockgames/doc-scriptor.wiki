@@ -31,7 +31,7 @@ _script.run([_owner]);
 * If the script hasn’t been compiled yet, it will be compiled before execution.
 
 * Calling `run()` without arguments re-executes the script on the current owner.\
-To rebind the script to a new owner, call `run(_owner)`.\
+* To rebind the script to a new owner, call `run(_owner)`.\
 If your entire script source code does not contain any access to `self.` (the owner), no rebinding is necessary.
 
 ## Running a script without an owner
