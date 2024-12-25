@@ -95,13 +95,15 @@ You can control how events propagate by using the `is_override` marker:
 * **Without `is_override`**: The entire chain of events triggers, following the inheritance hierarchy.
 
 > [!NOTE]
->More Information: [[Registering Broker Events]] and [[Scriptor Broker File Format]] for detailed instructions.
+>More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]] for detailed instructions.
 
 This approach gives you full control over how events behave, allowing you to design triggers that fit your game’s needs.
 
 ## Create Less Objects
-Taking the inheritance and the fact, that Scriptor is a _language_ into account, you will likely come to the point, that you need _less objects_ in your game code!
 
-You will probably end up with generic objects only (e.g. only one 'Monster' and maybe one 'Boss' object in your game), because you can create different types of objects with scripts outside your game code. Which means that you can set the sprites, the animations, the audio and everything that has to do with a monster in your scripts too!
+By leveraging inheritance and Scriptor’s _scripting_ capabilities, you can significantly reduce the number of objects in your game. For example:
 
-This keeps your game code small and at the same time offers you many new advantages.
+* Instead of creating separate objects for each monster type (e.g., Orc, Dragon), you can use one generic Monster object.
+* Use scripts to define attributes like sprites, animations, sounds, and behaviors dynamically.
+This approach keeps your game code streamlined while offering greater flexibility. Scripts can handle the unique traits of each entity, keeping your game scalable and easier to maintain.
+
