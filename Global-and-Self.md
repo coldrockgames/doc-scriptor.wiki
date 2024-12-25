@@ -51,7 +51,7 @@ self.some_method(1,2,3)
 self.new_var = 42
 ```
 
-## Global Scope(.global)
+## Global Scope (`global`)
 
 The global scope behaves as it does in GML, providing access to global variables and functions.
 
