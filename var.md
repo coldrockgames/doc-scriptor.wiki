@@ -25,20 +25,23 @@ var myvar = []
 var myvar = {}   
 ```
 
-### Initializers
-Assigning values to an array is supported, but not to struct members.
+## Initializers
+### Arrays:
+You can assign values to an array directly during initialization.
 
-Therefore, this is allowed:
+**Examples:**
 ```js
 var myarray = [1,2,3,4]
 var myarray = ["Hello", "World", self.text]
 ```
-
-But this is not allowed:
+### Structs:
+Unlike arrays, you cannot initialize struct members directly during declaration.
+**Invalid Example:**
 ```js
 var mystruct = { x:255, y:200 }   // This is an error
-
-// Use this instead
+```
+```js
+**Valid Example:**
 var mystruct = {}
 mystruct.x = 255
 mystruct.y = 200
