@@ -36,9 +36,9 @@ _script.run([_owner]);
 > If your script doesn’t reference `self.` (the owner), no rebinding is necessary
 
 ## Running a script without an owner
-You may completely ignore the owner of a script, but keep in mind, that you don't have `self.` available then.
+You can choose to ignore the owner of a script entirely, but in doing so, you lose access to `self.`.
 
-Some scripts act globally or do only things that are not bound to one specific object, so this is a valid option, but you must keep in mind, that you can't use `self`.
+This is suitable for scripts that act globally or perform tasks not tied to a specific object. Just keep in mind that any references to `self.` in such scripts will not work.
 
 ## Update/Change the Source Code of a Script
 There may be situations, where you need to change the source code of an already compiled script (maybe based on situations or actions of the player).
