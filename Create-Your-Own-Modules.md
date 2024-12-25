@@ -7,7 +7,7 @@ Modules do not have an _owner_ until they are included in a script. At that poin
 ## How to Create a Module  
 To create a module, use the `scriptor_add_module(...)` function (see [Module Functions](https://github.com/coldrockgames/doc-scriptor/wiki/Module-Functions#managing-your-modules) instead of `new Scriptor(...)`, which you would do, when you create a script.
 
-### **Example: Creating a Module **
+### Example: Creating a Module 
 
 ```js
 scriptor_add_module("roll_dice", @"
@@ -15,7 +15,7 @@ scriptor_add_module("roll_dice", @"
 ");
 ```
 In this example:
-* A module named `roll_dice` is created.\
+* A module named `roll_dice` is created.
 * The result of the roll is stored in the `dice_result` variable of the owner of the script.
 
 ## Using the Module
