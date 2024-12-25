@@ -6,8 +6,8 @@ There are, at the time of writing this documentation, two modules included in sc
 ```
 
 This module provides access to the most important macros and global variables from Raptor, such as:
-* `BROADCASTER`, 
-* `ROOMCONTROLLER`, 
+* `BROADCASTER`
+* `ROOMCONTROLLER`
 * `GAMECONTROLLER` 
 * `GAME_SPEED`
 
