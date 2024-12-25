@@ -1,5 +1,5 @@
 ## What is a UDL?
-Notepad++ supports custom-defined languages also known as User Defined Languages (UDLs). 
+Notepad++ supports **custom-defined languages** also known as User Defined Languages (UDLs). 
 
 ## How to install
 * Download the `scriptor (Dark Mode).xml` file from the bottom of this page.
