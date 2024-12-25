@@ -1,8 +1,8 @@
-Scriptor knows _three different scopes_:
+Scriptor operates with _three distinct scopes_, which are essential to understand when writing scripts:
 
-* The _script_ scope (local data in the running script)
-* The _owner_ scope (data in the object/instance that is bound to the script)
-* The _global_ scope (global variables and functions)
+* **_Script_ scope:** Local data within the running script.
+* **_Owner_ scope:** Data in the object/instance that is bound to the script.
+* **_Global_ scope:** Global variables and functions.
 
 It is important to understand the scopes, when writing a script.
 
