@@ -1,16 +1,19 @@
-The syntax of scriptor is a mixture of gml, BASIC and command shell scripting.
+The syntax of scriptor combines elements of gml, BASIC and command shell scripting.
 
-Some of the design decisions, that led to this syntax form have been done for performance reasons, to keep the parser as small and performant as possible, in case you need to recompile at runtime more often.
+Many design decisions were made with performance in mind, ensuring the parser remains lightweight and efficient, especially for scenarios requiring frequent runtime recompilation.
 
 This led to these _general syntax concepts_.
 
 ## General Syntax Concepts
 
 ### 1. You write a _script_, not a _program_
-A scriptor script runs from top to bottom, like a command shell script. There are no functions, classes or constructors.\
-It is executed line by line, from top to bottom.\
-Flow control is available through _loops_, _conditional if-statements_ and _goto_ commands.\
-To leave early, an _exit_ command is available.
+* A scriptor script executes line by line, from top to bottom, like a command shell script.\
+* The syntax does not support functions, classes, or constructors.\
+* Flow control is provided through:
+     * Loops (`for`, `while`, `do...until`
+     * Conditional `if` statements
+     * `goto`commands
+* Use the `exit` command to terminate the script early.
 
 ### 2. Every command must be in a single line
 This means, no builder pattern, no multi-line statements, no { code blocks } are allowed. Every line of code must be executable on its own.
