@@ -20,14 +20,14 @@ broker.start();
 broker.stop();
 ```
 
-### Fully Transparent Operation
+## Fully Transparent Operation
 
 Once started, the broker operates transparently and autonomously. It catches broadcasts and executes the associated scripts without requiring further interaction. This design allows for _almost_ codeless integration into your game!
 
 
 > [!NOTE]
-> The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no need to have multiple listeners in place for this task.\
-> But keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, it's the same as if you'd call the `clear()` method on the broker!
+> The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, the most recent one will replace the previous instance. \
+> But keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, equivalent to calling the `clear()` method on the broker!
 
 ## How Does It Work
 Once active, the broker will catch every broadcast you send through the [raptor broadcaster](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting).
