@@ -5,7 +5,6 @@ These functions work on a per-script basis, meaning, you need to call them for e
 
 ### register_script
 ```js
-/// @func	register_script(_type, _broadcast, _source_code)
 /// @desc	Register a new script for a type and a broadcast.
 ///		The type is the object type or script class name,
 ///		NOT a living instance!
@@ -13,12 +12,11 @@ These functions work on a per-script basis, meaning, you need to call them for e
 ///		If your game holds the scripts in files, use
 ///		register_file_async(...)
 /// @returns	boolean, whether the script was successfully compiled or not
-static register_script = function(_type, _broadcast, _source_code) {
+static register_script = function(_type, _is_override, _broadcast, _source_code) {
 ```
 
 ### register_file_async
 ```js
-/// @func	register_file_async(_type, _broadcast, _filename)
 /// @desc	Register a .scriptor file for a specific type and broadcast
 ///		NOTE: The file will be loaded async and this function supports
 ///		the builder pattern and it returns the async handle!
@@ -27,7 +25,7 @@ static register_script = function(_type, _broadcast, _source_code) {
 ///		.on_finished(function(result) {
 ///			// Do what you want to do
 ///		});
-static register_file_async = function(_type, _broadcast, _filename) {
+static register_file_async = function(_type, _is_override, _broadcast, _filename) {
 ```
 The file will be loaded async and the function supports the builder pattern and returns the async handle.
 To catch the point, when the file is loaded, do something like this:
