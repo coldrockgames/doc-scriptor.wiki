@@ -29,7 +29,7 @@ After starting your broker, it is fully transparent. You don't have to interact 
 > But keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, it's the same as if you'd call the `clear()` method on the broker!
 
 ## How Does It Work
-Once active, the broker will catch every broadcast you send through the _raptor broadcaster_.
+Once active, the broker will catch every broadcast you send through the [raptor broadcaster](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting).
 
 It looks at the `from` field of the broadcast (the _sender_), gets its type, and then checks the list of registered scripts for this type. See [[Registering Broker Events]].
 
