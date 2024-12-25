@@ -19,3 +19,6 @@ In this example:
 
 1. If `self.enemy.hp > 0`, the script jumps to the `skip_over` label, bypassing the line `self.enemy.set_state("die")`.
 2. The script resumes execution at the jump label.
+
+> [!NOTE]
+> Jump labels should have descriptive names to clarify their purpose
