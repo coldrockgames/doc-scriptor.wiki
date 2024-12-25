@@ -1,5 +1,4 @@
-The `for` loop, is an _Entry-controlled loop_. It's exit condition is checked at the beginning of the loop, so it might never run, if the condition is already false before the first iteration.
-
+The `for` loop, is an _Entry-controlled loop_. It's exit condition is evaluated at the beginning of each iteration. If the condition is false before the first iteration, the loop body will not execute.
 ### Definition
 ```
 for <variable> = <begin> to <end> [step <increment>]
@@ -7,9 +6,9 @@ for <variable> = <begin> to <end> [step <increment>]
 next
 ```
 
-The syntax of the for loop in scriptor is the same as in the BASIC language. You declare a variable and the range to count it. Optionally you may add a step size (the increment) of each iteration in the loop. This increment may be a negative number to create count-down loops instead of count-up loops.
+The syntax of the for loop in scriptor is the same as in the BASIC language. You declare a variable and specify the range it should iterate over. Optionally you may add a step size (the increment) of each iteration in the loop. This increment can also be a negative number to create count-down loops instead of count-up loops.
 
-The default increment is `1`.
+By default, the increment is set to `1`.
 
 The code inside the loop is repeated until the value of the _variable_ is exact or greater (or less than, if counting down) the _end_ value. If the value of the variable is exact the _end_ value, the loop iterates a last time.
 
