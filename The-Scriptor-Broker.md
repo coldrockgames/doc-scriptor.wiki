@@ -95,7 +95,7 @@ You can control how events propagate by using the `is_override` marker:
 * **Without `is_override`**: The entire chain of events triggers, following the inheritance hierarchy.
 
 > [!NOTE]
->More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]].
+>More Information: [[Registering Broker Events]] and [[Scriptor Broker File Format]] for detailed instructions.
 
 This approach gives you full control over how events behave, allowing you to design triggers that fit your game’s needs.
 
