@@ -1,4 +1,7 @@
-Aside of the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], you have these methods available to manage your event registrations.
+Aside of the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], you have two options to initialize/connect your ingame-broadcasts to the scripts, you want to launch.
+
+## 1. Register them manually
+These functions work on a per-script basis, meaning, you need to call them for each single event registration.
 
 ### register_script
 ```js
@@ -26,14 +29,17 @@ static register_script = function(_type, _broadcast, _source_code) {
 ///		});
 static register_file_async = function(_type, _broadcast, _filename) {
 ```
+The file will be loaded async and the function supports the builder pattern and returns the async handle.
+To catch the point, when the file is loaded, do something like this:
+```js
+broker.register_file_async(mytype, "mybroadcast", "myevent.scriptor")
+.on_finished(function(result) {
+    // Do what you want to do
+});
+```
 
-## Registering Scripts and Events to the Broker
-You have two options to initialize/connect your ingame-broadcasts to the scripts, you want to launch:
-
-**1. Register them manually**
-
-**2. Register them all-at-once through a config file**\
-In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker by calling
+## 2. Register them all-at-once through a config file
+In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker at once by calling
 ```js
 /// @func	configure_from(_filename)
 /// @desc	Configure multiple events and scripts through a configuration file
@@ -41,10 +47,4 @@ In a bigger game project, this will be your preferred way. Following the [[Scrip
 broker.configure_from_async(_filename);
 ```
 
-This function reads a configuration file asynchronously and return the _async worker_, so you may catch the moment, when the file is loaded by doing something like this:
-```js
-broker.configure_from_async(_filename)
-.on_finished(function(file_contents) {
-    // Do whatever you want to do
-});
-```
+This function reads a configuration file asynchronously and also supports the builder pattern, so you can catch the completion of the loading process in the same way, as shown above at _register_file_async_.
