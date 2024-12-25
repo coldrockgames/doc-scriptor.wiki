@@ -13,7 +13,7 @@ Script variables are *local* to the script and are automatically deleted when th
 * Declaring a variable with `var` raises an error if the variable already exists, preventing accidental overwrites.
 * This helps maintain clean and error-free code, especially in complex scripts.
 
-These examples create script variables:
+For Example:
 ```js
 // Declare and assign a variable
 var myvar = 15
