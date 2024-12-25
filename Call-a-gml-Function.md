@@ -1,9 +1,7 @@
+## Overview
+GameMaker lacks functionality to directly call built-in functions using their names, which can make "reflection-like" tasks challenging. Since there's no way to directly retrieve a function pointer for built-ins, we must use a **translation dictionary** to map function names to their corresponding implementations.
 
-If you ever tried to do "reflection-like" things in gml, you will likely have faced its limitations. One of these is the fact, that you _can not call_ a built-in gml function using its name. GameMaker simply offers no functionality for that.
-
-As long as we don't have a way to directly get the function pointer to a built-in, we are forced to use some translation dictionary, from the name to the function.
-
-So, if you want to call functions like `array_push` or `asset_get_index` in your scriptor script, we need to help gml a little bit here.
+For example, if you want to call functions like `array_push` or `asset_get_index` in a `Scriptor` script, this translation dictionary bridges the gap.
 
 ## ScriptorGml
 This script, located directly in the `gml-scriptor` folder of your project, is exactly that: A translation dictionary.
