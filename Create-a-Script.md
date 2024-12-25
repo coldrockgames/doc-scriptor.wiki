@@ -8,7 +8,7 @@ Each script can be bound to an `owner`  at the time of creation (or rebound late
 
 Tip: Assign a meaningful name to your script to make it easier to identify where compile-time or runtime errors occur.
 
-By default, a script is *not automatically compiled* when created. However, you can compile it immediately by calling `.compile()` on the constructor. This is a builder function and returns `self`, allowing for create-and-compile in one step:
+By default, a script is **not automatically compiled** when created. However, you can compile it immediately by calling `.compile()` on the constructor. This is a builder function and returns `self`, allowing for create-and-compile in one step:
 
 ```js
 var _script = new Scriptor(_name, _script_source_code, [_owner]).compile();
