@@ -1,4 +1,4 @@
-In keeping with Scriptor’s design principle that "each command must be in one line", comments are limited to single-line comments using `//` at the beginning of a line.
+In revision with Scriptor’s design principle, each command must be in one line using `//` at the beginning.
 
 ```js
 // This is a correct comment (the only one!)
