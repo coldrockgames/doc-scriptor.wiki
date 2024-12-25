@@ -10,6 +10,10 @@ break
 continue
 ```
 
-`break` steps out of the loop, ignoring the exit condition and continues the script execution in the first line after the loop.
+### `break`
+* Exits the loop immediately, bypassing the exit condition.
+* The script resumes execution at the first line after the loop.
 
-`continue` immediately returns to the beginning of the loop and checks the exit condition.
+### `continue` 
+* Skips the remaining code in the current iteration.
+* Immediately jumps back to the beginning of the loop to reevaluate the exit condition.
