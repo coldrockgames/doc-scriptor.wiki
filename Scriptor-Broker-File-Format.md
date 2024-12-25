@@ -29,14 +29,14 @@ Here’s an example of how the configuration for the object model in [[The Scrip
 }
 ```
 ## File Structure Explained
-**1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The ScriptorBroker compares these names with the broadcast sender's type.
-**2. Events**: Each object contains a list of events (e.g., on_combat_start, on_hit) that match the broadcast titles. The broker triggers scripts based on these event names.
+**1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The **ScriptorBroker** compares these names with the broadcast **sender's type**.
+**2. Events**: Each object contains a list of events (e.g., `on_combat_start`, `on_hit`) that match the broadcast titles. The broker triggers scripts based on these event names.
 **3. Event Definitions**: Each event includes:
 * `is_override`: A boolean value that determines if the event overrides inherited events.
 * `script_file`: The name of the script file to execute.
 
 
-## Where Shall I Place My Script Files?
+## Where to Place Script Files?
 Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
 
 ### The Scriptor_Configuration File
@@ -59,10 +59,10 @@ The default configuration file looks like this:
 #macro	SCRIPTOR_ROOT_FOLDER			"scripts/"
 ```
 
-In most games, you don't need to modify these settings and they are quite self-explanatory.
+In most cases, you won’t need to adjust these settings as they are straightforward and self-explanatory.
 
-The default folder for your script files is `scripts` and is placed at the root level of your _included files_ in GameMaker. You may change this value to anything you want, but make sure, the string ends with a `/` slash character.
+The default folder for your script files is `scripts`, located at the root level of your _included files_ in GameMaker. You may change this value to anything you want, but make sure, the string ends with a `/` to maintain compatibility.
 
-If you want to place your scripts directly in the root folder of your _included files_ (what I _do NOT recommend!_), you may set this to an empty string `""`.
+If you prefer to store your scripts directly in the root folder of your _included files_ (something that I _do NOT recommend!_), you can set the value to an empty string `""`.
 
-You can also see, that the file extension changes in the _release_ configuration. With `raptor-pro`, you also acquired a license to the `raptor-json-compiler`, which will encrypt your script files' source code in release configuration, so nobody can tinker with them in your game when published.
+Additionally, note that the file extension changes in the _release_ configuration. With `raptor-pro`, you also acquired a license to the `raptor-json-compiler`, which encrypts your script files’ source code in the release build. This ensures your scripts are secure and cannot be tampered with once your game is published.
