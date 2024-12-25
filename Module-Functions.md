@@ -18,11 +18,12 @@ The `#include` statement works at compile time, meaning the module's code is ins
 #include your_module
 ```
 
-The `#include statement` places the content of the specified module exactly at its location in the script. You can include anything, from a single line of code to an entire sequence, as a module.
+The `#include´ statement places the content of the specified module exactly at its location in the script. You can include anything, from a single line of code to an entire sequence, as a module.
 
 
 ## Managing Your Modules
-To work with modules, there is no class needed to be instantiated, you can manage the modules through a group of _global functions_.
+Modules are managed using global functions, eliminating the need for instantiating classes. Below are the available functions for working with modules:
+
 
 ```js
 /// @func scriptor_add_module(_name, _source_code)
