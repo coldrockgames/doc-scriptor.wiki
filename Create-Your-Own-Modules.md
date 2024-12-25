@@ -1,4 +1,4 @@
-Creating a module in Scriptor is as simple as creating any script, with just a few differences::
+Creating a module in Scriptor is as simple as creating any script, with just a few differences:
 * **No Compilation or Execution Needed:**
 Modules are passive pieces of code and do not require compilation or execution when created. They are only compiled and executed when `#include`d in another script.
 * **No Owner:**  
