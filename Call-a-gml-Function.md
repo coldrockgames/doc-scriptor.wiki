@@ -1,3 +1,4 @@
+
 If you ever tried to do "reflection-like" things in gml, you will likely have faced its limitations. One of these is the fact, that you _can not call_ a built-in gml function using its name. GameMaker simply offers no functionality for that.
 
 As long as we don't have a way to directly get the function pointer to a built-in, we are forced to use some translation dictionary, from the name to the function.
