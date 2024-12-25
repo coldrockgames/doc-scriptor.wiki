@@ -1,14 +1,14 @@
-To create a new script, you only need to create an instance of the `Scriptor` class:
+To create a new script, you only need to instantiate the `Scriptor` class:
 
 ```js
 var _script = new Scriptor(_name, _script_source_code, [_owner]);
 ```
 
-Each script can be bound to an `owner` at this point (or rebound when executed, see below), which can be any struct class or a game object. This owner is available in the script as `self.`, means, the script acts as if it would be "a part of the owner".
+Each script can be bound to an `owner`  at the time of creation (or rebound later during execution, see below). The owner can be any struct, class, or game object.  Within the script, the owner is accessible as `self.`, meaning the script behaves as if it were "a part of the owner".
 
-Give your script a meaningful name, so you get a clear indication in which script a (compile- or runtime-)error occurred.
+Tip: Assign a meaningful name to your script to make it easier to identify where compile-time or runtime errors occur.
 
-By default, a script is not automatically compiled, when created, but you can do so, if you wish, by immediately calling `.compile()` on the constructor. This is a builder function, it returns `self`, so this call is perfectly valid to create-and-compile a script in one go:
+By default, a script is *not automatically compiled* when created. However, you can compile it immediately by calling `.compile()` on the constructor. This is a builder function and returns `self`, allowing for create-and-compile in one step:
 
 ```js
 var _script = new Scriptor(_name, _script_source_code, [_owner]).compile();
