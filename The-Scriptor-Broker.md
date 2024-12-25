@@ -1,18 +1,17 @@
 ## Integration (Almost) Without Code
-The `ScriptorBroker` is a [broadcast receiver](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting) listening to `"*"` (all broadcasts).
-Whenever a broadcast is sent, it catches it and looks into the details (sender, name,...).
+The `ScriptorBroker` is a [broadcast receiver](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting) that listens to `"*"` (all broadcasts).
+Whenever a broadcast is sent, the broker intercepts it, examines the details (e.g., sender, name), and executes the corresponding script if registered.
 
-If a script is registered for the sender's type and broadcast name, the script will be launched.
+To create a broker, instantiate the `ScriptorBroker` class and store the instance in your game controller, room controller, or any other appropriate location:
 
-In order to create one, you simply construct an instance and keep it (in your game controller, room controller, wherever you want).
-
-In case, you want a different broadcast filter than `"*"` in your game, you may supply it with the constructor.
 ```js
 broker = new ScriptorBroker([filter]);
 ```
-That's it!
+* If you want the broker to listen to all broadcasts, use the default `"*"` filter.
+* To limit the broadcasts the broker listens to, supply a specific filter when creating the instance.
+## Start and Stop the Broker
 
-To set it to the active listening state, call `start()`, and to switch it off from listening, call `stop()`.
+Activate or deactivate the broker as needed using `start()` and `stop()`.
 ```js
 // Start listening for broadcasts
 broker.start();
@@ -21,8 +20,10 @@ broker.start();
 broker.stop();
 ```
 
-### 100% transparent
-After starting your broker, it is fully transparent. You don't have to interact with it in any way, it works autonomous, catches broadcasts and executes your scripts. It is there for an _almost_ codeless integration into your game!
+### Fully Transparent Operation
+
+Once started, the broker operates transparently and autonomously. It catches broadcasts and executes the associated scripts without requiring further interaction. This design allows for _almost_ codeless integration into your game!
+
 
 > [!NOTE]
 > The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no need to have multiple listeners in place for this task.\
