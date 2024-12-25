@@ -3,4 +3,4 @@
 exit
 ```
 
-This is a very simple command that will end the script here. It works similar to a `return` statement, you know from other languages.
+The `exit` command is a simple way to terminate a script. It functions similarly to the `return` statement in other programming languages.
