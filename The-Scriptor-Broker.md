@@ -31,31 +31,9 @@ After starting your broker, it is fully transparent. You don't have to interact 
 ## How Does It Work
 Once active, the broker will catch every broadcast you send through the _raptor broadcaster_.
 
-It looks at the `from` field of the broadcast (the _sender_), gets its type, and then checks the list of registered scripts for this type.
+It looks at the `from` field of the broadcast (the _sender_), gets its type, and then checks the list of registered scripts for this type. See [[Registering Broker Events]].
 
 If the type is found _and_ a script with a name equal to the `title` of the broadcast exists, this script is now started with a dynamic _rebind_ to the sender of the broadcast as owner of the script. So, if your script uses the `self.` keyword, it will access the sender of the broadcast.
-
-## Registering Scripts and Events to the Broker
-You have two options to initialize/connect your ingame-broadcasts to the scripts, you want to launch:
-
-**1. Register them manually**
-
-**2. Register them all-at-once through a config file**\
-In a bigger game project, this will be your preferred way. Following the [[Scriptor Broker File Format]], you may send the entire configuration to the broker by calling
-```js
-/// @func	configure_from(_filename)
-/// @desc	Configure multiple events and scripts through a configuration file
-///			in .json format, which holds all event definitions in one place.
-broker.configure_from_async(_filename);
-```
-
-This function reads a configuration file asynchronously and return the _async worker_, so you may catch the moment, when the file is loaded by doing something like this:
-```js
-broker.configure_from_async(_filename)
-.on_finished(function(file_contents) {
-    // Do whatever you want to do
-});
-```
 
 ## What About Inheritance?
 Good question!
