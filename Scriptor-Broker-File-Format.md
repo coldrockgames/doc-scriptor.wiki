@@ -33,3 +33,32 @@ The structure is very simple:
 * The root level objects are named exactly as your ingame-objects' names. ScriptorBroker hooks on the type name of your objects, this is what it compares, when it catches a broadcast and examines the _sender_ of the broadcast.
 * Each of those objects holds a list of "events". These are the names of your broadcasts (the broadcasts' _title_ field) and are also compared by the broker, when it catches a broadcast.
 * Each of those event definitions hold a simple structure, containing an `"is_override"` bool value and the name of the `"script_file"` to execute.
+
+## Where Shall I Place My Script Files?
+Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
+
+### Scriptor_Configuration
+Scriptor only needs a few configuration keys to work.
+
+The default configuration file looks like this:
+```js
+/*
+    Configuration values for the Scriptor language
+*/
+
+// The file extension for scriptor scripts
+#macro		   SCRIPTOR_EXTENSION		".scriptor"
+#macro release:SCRIPTOR_EXTENSION		".scx"
+
+// A sub folder in your working_directory (included files)
+// where all scriptor files are stored.
+// Set it to "" if you store your scriptor files in included 
+// files root.
+#macro	SCRIPTOR_ROOT_FOLDER			"scripts/"
+```
+
+In most games, you don't need to modify these settings and they are quite self-explanatory.
+
+The default folder for your script files is `scripts` and is placed at the root level of your _included files_ in GameMaker. You may change this value to anything you want, but make sure, the string ends with a `/` slash character.
+
+If you want to place your scripts directly in the root folder of your _included files_ (what I _do NOT recommend!_), you may set this to an empty string `""`.
