@@ -103,7 +103,7 @@ This approach gives you full control over how events behave, allowing you to des
 
 By leveraging inheritance and Scriptor’s _scripting_ capabilities, you can significantly reduce the number of objects in your game. For example:
 
-* Instead of creating separate objects for each monster type (e.g., Orc, Dragon), you can use one generic Monster object.
+* Instead of creating separate objects for each monster type (e.g., Orc, UndeadLord), you can use one generic Monster object.
 * Use scripts to define attributes like sprites, animations, sounds, and behaviors dynamically.
 This approach keeps your game code streamlined while offering greater flexibility. Scripts can handle the unique traits of each entity, keeping your game scalable and easier to maintain.
 
