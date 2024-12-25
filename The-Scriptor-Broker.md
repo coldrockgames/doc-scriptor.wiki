@@ -30,11 +30,15 @@ The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, t
 > Keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, equivalent to calling the `clear()` method on the broker!
 
 ## How Does It Work
-Once active, the broker will catch every broadcast you send through the [raptor broadcaster](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting).
+1. ### Broadcast Interception
+When active, the broker captures every broadcast sent via the [raptor broadcaster](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting). 
 
-It looks at the `from` field of the broadcast (the _sender_), gets its type, and then checks the list of registered scripts for this type. See [[Registering Broker Events]].
+2. ### Sender and Script Matching
+It inspects the `from` field of the broadcast (the _sender_), retrieves its type, and checks if a script is registered for that type. See [[Registering Broker Events]].
 
-If the type is found _and_ a script with a name equal to the `title` of the broadcast exists, this script is now started with a dynamic _rebind_ to the sender of the broadcast as owner of the script. So, if your script uses the `self.` keyword, it will access the sender of the broadcast.
+3. ### Script Execution
+If the type is found _and_ a script with a name equal to the `title` of the broadcast exists, the broker executes the script, dynamically rebinding the sender as the owner (`self.`) of the script.
+* Scripts using the `self.` keyword will refer to the broadcast sender.
 
 ## What About Inheritance?
 Good question!
