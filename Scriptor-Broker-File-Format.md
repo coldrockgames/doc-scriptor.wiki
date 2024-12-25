@@ -1,10 +1,9 @@
-For professional game projects, you will likely have a large amount of scripts and events, which shall be configurable without modifying the game's source code.
+## Overview
 
-If you have dozens of objects and maybe a hundred different monsters or cards, it can be a very tedious task to register them all one-by-one. For this situation, the ScriptorBroker allows you to bulk-load all definitions through one single json-configuration file.
+For professional game projects with numerous scripts and events, managing configurations directly in the game source code can become tedious and error-prone. The **ScriptorBroker** simplifies this process by allowing you to **bulk-load** definitions through a single JSON configuration file.
 
-Here is a short example of the structure of this file, we'll go through it step-by-step after the code.
-
-This is, how the event configuration of the object model shown in [[The Scriptor Broker]] could look like as a json config:
+## Example Configuration File
+Here’s an example of how the configuration for the object model in [[The Scriptor Broker]] could look as a json file:
 ```json
 {
     "Monster": {
