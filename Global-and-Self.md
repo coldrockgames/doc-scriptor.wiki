@@ -1,33 +1,44 @@
 Scriptor operates with _three distinct scopes_, which are essential to understand when writing scripts:
 
-* **_Script_ scope:** Local data within the running script.
-* **_Owner_ scope:** Data in the object/instance that is bound to the script.
-* **_Global_ scope:** Global variables and functions.
-
-It is important to understand the scopes, when writing a script.
+* **Script Scope:** Local data within the running script.
+* **Owner Scope:** Data in the object/instance that is bound to the script.
+* **Global Scope:** Global variables and functions.
 
 ### Script Variable Scope
-You can do this with or without the keyword `var`. A script variable exists only inside the script and is automatically deleted when the script ends.
 
-Using `var` has the advantage of raising an error, if the variable is already declared. This can save you from accidental reusing a variable name in the script and overwriting data.
+Script variables are **local ** to the script and are automatically deleted when the script ends. You can declare these variables with or without the `var` keyword.
+
+### Advantages of Using `var`
+
+* Declaring a variable with var raises an error if the variable already exists, preventing accidental overwrites.
+* This helps maintain clean and error-free code, especially in complex scripts.
 
 These examples create script variables:
 ```js
+// Declare and assign a variable
 var myvar = 15
 myvar = 15
 
+// Create a struct with properties
 myvar = {}
 myvar.innervar  = 23
 myvar.innervar2 = 24
 
+// Create an array and modify it
 myvar = [0,1,2,3]
 array_push(myvar, 4,5,6)
 ```
 
-### Owner Scope (self)
-You can read, write, even create and delete variables on the owner of the script and you can call its methods.
+## Owner Scope (self)
 
-To do this, prefix your command with `self.`. Everything is redirected to the owner then.
+The owner scope allows you to access, modify, create, and delete variables within the object or instance bound to the script. You can also call the owner's methods.
+
+### How to Use
+* Prefix commands with self. to reference the owner.
+* All operations are redirected to the owner's variables and methods.
+
+
+
 
 ```js
 // If the owner is a game object, this will move the object by 100 pixels in x
