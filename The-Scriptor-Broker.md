@@ -90,7 +90,10 @@ If your game enters combat against the _UndeadLord_, and the player lands a hit,
 
 ### Overriding Base Event Definitions
 It's your choice!\
-You may mark an event as `is_override`, which will break the chain and only execute from this level, or you do _not_ set override, then the entire chain triggers.
+You can control how events propagate by using the `is_override` marker:
+* **With `is_override `**: The chain is broken, and only the current level’s event executes.
+* **Without `is_override`**: The entire chain of events triggers, following the inheritance hierarchy.
+
 More on this in [[Registering Broker Events]] and the [[Scriptor Broker File Format]].
 
 So, you can have it both, whatever fits better in your game.\
