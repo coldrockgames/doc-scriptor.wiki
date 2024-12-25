@@ -19,7 +19,8 @@ In this example:
 * The result of the roll is stored in the `dice_result` variable of the owner of the script.
 
 ## Using the Module
-Once created, the module can be included in any script using `#include`. For example:
+Once created, the module can be included in any script using `#include`.  
+For example:
 
 ```js
 #include roll_dice
