@@ -49,5 +49,9 @@ You don’t need to create a new `scriptor` instance; instead instead, update th
 _script.update_source_code(_new_source);
 ```
 > [!NOTE]
-> This will cause a recompile when you `.run()` the script next time.\
-> `update_source_code` is also chainable, so you may as well invoke `.update_source_code(...).compile()` right now.
+> * This method triggers a recompile the next time the script is executed with `.run()`.\
+> * The `update_source_code` method is chainable, so you can call it along with `.update_source_code(...).compile()` immediately:
+
+```js
+_script.update_source_code(_new_source).compile();
+```
