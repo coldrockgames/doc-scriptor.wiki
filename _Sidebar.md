@@ -12,7 +12,7 @@
 
 ## Scriptor Syntax
 * [[Syntax Overview]]
-* [[global and self]]
+* [[Global and Self]]
 * [[Expressions]]
 * [[Assignments]]
 * [[Jump Labels]]
