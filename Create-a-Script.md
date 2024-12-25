@@ -15,12 +15,11 @@ var _script = new Scriptor(_name, _script_source_code, [_owner]).compile();
 ```
 
 ## Best Practice
-It is recommended, that you bulk-create (and compile) your scripts during game start, on the initial loading screen.
+It is recommended to bulk-create and compile your scripts during game startup, such as on the initial loading screen.
 
-As scriptor is optimized for run-performance to allow the scripts to execute as-fast-as-possible, most of the complex calculation and interpretation work needs to be done during the compile step.
+* **Reason**: Scriptor is optimized for runtime performance, meaning the complex calculations and interpretation occur during the compile step. This requires more resources during compilation but ensures lightning-fast execution later.
 
-This results in a bigger resource hunger when compiling, for the benefit of a lightning-fast runtime execution of the script.\
-Therefore, compile your scripts at game start and just `.run()` them when you need them during your running game.
+* **Implementation**: Compile your scripts during game startup and simply call .run() when needed during gameplay.
 
 ## Rebinding the Owner
 When you create a game with lots of objects of the same kind, like Bullets or Cards or NPCs, which are all three typical consumers of scripts, you will find it ineffective, to create hundreds of copies of the same script and also compile them hundreds of times.
