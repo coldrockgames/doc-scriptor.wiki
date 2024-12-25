@@ -85,8 +85,8 @@ You can see, that events occur in multiple places, like the `on_hit`, which trig
 
 ### Inheritance Matters!
 If your game enters combat against the _UndeadLord_, and the player lands a hit, there are two possible outcomes:
-* Either, only the `on_hit` of the _UndeadLord_ triggers,
-* Or, the entire chain triggers the `on_hit`, from Monster -> Boss -> UndeadLord (in this order)
+* **Single Event Execution**: Only the `on_hit` of the _UndeadLord_ triggers
+* **Chained Event Execution**: The `on_hit` events trigger in sequence from Monster -> Boss -> UndeadLord
 
 ### Overriding Base Event Definitions
 It's your choice!\
