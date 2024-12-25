@@ -3,7 +3,7 @@
 if <condition>[== true] then <action>
 ```
 
-The _if statement_ allows you to make a _decision_ in your code. You _must_ define an _action_ to be performed, if the _condition_ resolves to `true`.
+The `if` statement is used to make decisions in your code by evaluating a condition and performing an action `if` the condition is `true`.
 
 ```js
 // Check for some value and leave, if you are done
