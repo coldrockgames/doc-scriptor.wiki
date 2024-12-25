@@ -5,7 +5,11 @@ There are, at the time of writing this documentation, two modules included in sc
 #include raptor
 ```
 
-Include this module to have the most important macros/global variables of raptor available in your script, like the `BROADCASTER`, the `ROOMCONTROLLER`, the `GAMECONTROLLER` or the `GAME_SPEED`.
+This module provides access to the most important macros and global variables from Raptor, such as:
+* `BROADCASTER`, 
+* `ROOMCONTROLLER`, 
+* `GAMECONTROLLER` 
+* `GAME_SPEED`
 
 These macros are included in this module:
 ```js
