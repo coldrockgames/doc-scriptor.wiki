@@ -22,6 +22,7 @@ for i = 1 to 10
 next
 ```
 
+
 ### `continue` 
 * Skips the remaining code in the current iteration.
 * Immediately jumps back to the beginning of the loop to reevaluate the exit condition.
