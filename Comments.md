@@ -1,4 +1,4 @@
-Comment lines also follow the design pattern of scriptor, "each command must be in one line", therefore, the only supported comments are `//` at the beginning of the line.
+In keeping with Scriptor’s design principle that "each command must be in one line", comments are limited to single-line comments using `//` at the beginning of a line.
 
 ```js
 // This is a correct comment (the only one!)
