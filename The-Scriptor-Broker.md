@@ -4,7 +4,7 @@ Whenever a broadcast is sent, it catches it and looks into the details (sender, 
 
 If a script is registered for the sender's type and broadcast name, the script will be launched.
 
-To create it, you simply construct an instance and keep it (in your game controller, room controller, wherever you want).
+In order to create one, you simply construct an instance and keep it (in your game controller, room controller, wherever you want).
 
 In case, you want a different broadcast filter than `"*"` in your game, you may supply it with the constructor.
 ```js
@@ -12,7 +12,7 @@ broker = new ScriptorBroker([filter]);
 ```
 That's it!
 
-To set it to active listeining state, invoke `start()` and to stop it from listening, invoke `stop()`.
+To set it to the active listening state, call `start()`, and to switch it off from listening, call `stop()`.
 ```js
 // Start listening for broadcasts
 broker.start();
@@ -22,10 +22,10 @@ broker.stop();
 ```
 
 ### 100% transparent
-After starting your broker, it is fully transparent. You don't have to interact with it in any way, it works autonomous, catches broadcasts and executes your scripts. That's why it is an _almost_ codeless integration into your game!
+After starting your broker, it is fully transparent. You don't have to interact with it in any way, it works autonomous, catches broadcasts and executes your scripts. It is there for an _almost_ codeless integration into your game!
 
 > [!NOTE]
-> The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no reason to have multiple listeners in place for this task.\
+> The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no need to have multiple listeners in place for this task.\
 > But keep in mind, that creating a new instance of the broker will **drop all registered scripts on all types**, it's the same as if you'd call the `clear()` method on the broker!
 
 ## How Does It Work
@@ -93,6 +93,6 @@ You are in control, what will run, just by designing your events in the way you 
 ## Create Less Objects
 Taking the inheritance and the fact, that Scriptor is a _language_ into account, you will likely come to the point, that you need _less objects_ in your game code!
 
-You will likely end up with generic objects only (like just a `Monster` and maybe a `Boss` object in your game), because you can create scripts for everything outside of your game code. So you can set the sprite, the animations, the audio, everything related to a monster in your scripts too!
+You will probably end up with only generic objects (e.g. only one 'monster' and maybe one 'boss' object in your game), because you can create different types of objects with scripts outside your game code. Which means that you can set the sprites, the animations, the audio and everything that has to do with a monster in your scripts too!
 
-This keeps your game code small. Scripting your game has many advantages.
+This keeps your game code small and at the same time offers you many new advantages.
