@@ -37,7 +37,7 @@ The structure is very simple:
 ## Where Shall I Place My Script Files?
 Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
 
-### Scriptor_Configuration
+### The Scriptor_Configuration File
 Scriptor only needs a few configuration keys to work.
 
 The default configuration file looks like this:
