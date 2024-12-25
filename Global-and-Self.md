@@ -4,7 +4,7 @@ Scriptor operates with _three distinct scopes_, which are essential to understan
 * **Owner Scope:** Data in the object/instance that is bound to the script.
 * **Global Scope:** Global variables and functions.
 
-### Script Variable Scope
+## Script Variable Scope
 
 Script variables are **local ** to the script and are automatically deleted when the script ends. You can declare these variables with or without the `var` keyword.
 
