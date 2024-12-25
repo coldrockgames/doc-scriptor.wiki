@@ -2,7 +2,7 @@ Once you have included the `gml-scriptor.yymps` file in your project or created 
 
 ![image](https://github.com/user-attachments/assets/fe23e3ea-bcb6-46d1-b969-0dc4f4f22133)
 
-All files are prefixed with `Scriptor` (for classes), or `scriptor_` (for global functions), to minimize the risk of a name-clash with your project.\
+All files are prefixed with either `Scriptor` (for classes) or `scriptor_` (for global functions) to minimize the risk of name-clashes with your project.\
 There are only 2 Files, you will be interacting with directly:
 * `Scriptor` (the main class)
 * `ScriptorGml` in case, you need to extend the available `gml` functions (see [[Call a gml Function]])
