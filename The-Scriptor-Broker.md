@@ -22,7 +22,7 @@ broker.stop();
 ```
 
 ### 100% transparent
-After starting your broker, it is fully transparent. You don't have to interact with it in any way, it works autonomous, catches broadcasts and executes your script. That's why it is an _almost_ codeless integration into your game!
+After starting your broker, it is fully transparent. You don't have to interact with it in any way, it works autonomous, catches broadcasts and executes your scripts. That's why it is an _almost_ codeless integration into your game!
 
 > [!NOTE]
 > The `ScriptorBroker` is a _singleton_ class! If you create multiple instances, they will replace each other, as there is no reason to have multiple listeners in place for this task.\
