@@ -15,11 +15,12 @@ This led to these _general syntax concepts_.
      * `goto`commands
 * Use the `exit` command to terminate the script early.
 
-### 2. Every command must be in a single line
-This means, no builder pattern, no multi-line statements, no { code blocks } are allowed. Every line of code must be executable on its own.
+### 2. Every command must be on a single line
+* Multi-line statements, builder patterns, and { `code blocks` } are not allowed
+* Each line must be self-contained and executable.
 
 ### 3. "if" requires "then"
-The keyword `then`, known from the BASIC language, has been included in the requirements of _if-statements_, to separate the _condition_ block from the _action_ block.
+The `then` keyword, known from the BASIC language, has been included in the requirements of _if-statements_, to separate the _condition_ block from the _action_ block.
 
 ```js
 // This is an error
@@ -46,5 +47,5 @@ go_ahead:
 // continue your script
 ```
 
-### 5. No semicolon `;` is required
-As each statement runs on its own line, there is no need to finalize a statement with a `;` semicolon.
+### 5. No semicolon `;` required
+Since each statement is written on a single line, there is no need for semicolons to terminate commands.
