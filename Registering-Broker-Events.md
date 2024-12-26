@@ -1,4 +1,4 @@
-In addition to the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], there are two primary methods to connect your in-game broadcasts to the scripts you want to launch
+In addition to the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], there are three methods available to connect your in-game broadcasts to the scripts you want to launch.
 
 ## 1. Register Scripts Manually
 These functions operate on a per-script basis, meaning you must call them for each individual event registration.
@@ -45,6 +45,26 @@ broker.load_configuration_async(_filename);
 ```
 
 This function reads a configuration file asynchronously and also supports the builder pattern, so you can catch the completion of the loading process in the same way, as shown above at _register_file_async_.
+
+## 3. Write Self-Registering Scripts
+If your game grows so big, that you feel, a global configuration file is not enough (because it grows too big, too many events), you have the option to let your scripts register themselves with the broker upon compile.
+
+If you use this method, you can omit any configuration file, and you don't even need to call `load_configuration_async`.
+
+Instead, you register your entire file tree of scripts from your _included files_ with the global function `scriptor_read_script_tree_async` and you use the `#broker` preprocessor directive in your scripts to register them with the broker.
+
+The command looks like this:
+```js
+#broker <sender> <broadcast> [override]
+```
+
+You may add as many `#broker` lines in your script as you wish, because a script may be triggered by multiple events.
+
+Using this approach has pros and cons.\
+**Pro:** No gigantic config file, no loops of registering single files, it all happens "automatically", which is great.\
+**Con:** If your game is big (I mean _hundreds of scripts_), and you want to rename a broadcast, you might have to edit _hundreds_ of files with the new broadcast name instead of a simple search & replace in the central config file.
+
+It's up to you, which of these methods is the best for your game. Each game is different and so are their requirements.
 
 ## Best Practices: 
 * For Small Projects: Use `register_script` or `register_file_async` for simple setups or during development.
