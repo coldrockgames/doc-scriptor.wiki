@@ -55,11 +55,7 @@ Instead, you register your entire file tree of scripts from your _included files
 
 The command looks like this:
 ```js
-#broker <sender> <broadcast> [override]
-```
-
-In a real script, it might look like this:
-```js
+// #broker <sender> <broadcast> [override]
 #broker	Monster monster.combat.attack.start override
 
 #include raptor
