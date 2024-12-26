@@ -58,6 +58,16 @@ The command looks like this:
 #broker <sender> <broadcast> [override]
 ```
 
+In a real script, it might look like this:
+```js
+#broker	Monster monster.combat.attack.start override
+
+#include raptor
+#include raptor_logger
+
+ilog("monster is starting its attack...")
+```
+
 You may add as many `#broker` lines in your script as you wish, because a script may be triggered by multiple events.
 
 Using this approach has pros and cons.\
@@ -68,5 +78,5 @@ It's up to you, which of these methods is the best for your game. Each game is d
 
 ## Best Practices: 
 * For Small Projects: Use `register_script` or `register_file_async` for simple setups or during development.
-* For Large Projects: Prefer using a configuration file to manage events and scripts in a centralized and scalable way.
+* For Large Projects: Prefer using a configuration file to manage events and scripts in a centralized and scalable way or enter the path of self-registering.
 
