@@ -13,7 +13,7 @@ This led to these _general syntax concepts_.
      * Loops (`for`, `while`, `do...until`
      * Conditional `if` statements
      * `goto`commands
-* Use the `exit` command to terminate the script early.
+* Use the `exit` command to terminate the script at any given point.
 
 ### 2. Every command must be on a single line
 * Multi-line statements, builder patterns, and { `code blocks` } are not allowed
