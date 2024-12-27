@@ -37,7 +37,7 @@ You cannot directly assign a value to a specific index of an array using the bra
 ### Invalid Example:
 
 ```js
-my_array[4] = 25            **// This does NOT work!**
+my_array[4] = 25                  // This does NOT work!
 ```
 ### Valid Example:
 Instead of direct indexing, use the `array_set` function:
