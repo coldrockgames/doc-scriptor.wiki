@@ -1,30 +1,52 @@
-## Overview
-
-For professional game projects with numerous scripts and events, managing configurations directly in the game source code can become tedious and error-prone. The **ScriptorBroker** simplifies this process by allowing you to **bulk-load** definitions through a single JSON configuration file.
+For professional game projects with numerous scripts and events, managing configurations directly in the game source code can become tedious and error-prone. The ScriptorBroker simplifies this process by allowing you to **bulk-load** definitions through a single JSON configuration file.
 
 ## Example Configuration File
 Here’s an example of how the configuration for the object model in [[The Scriptor Broker]] could look like as a json file:
 ```json
 {
     "Monster": {
-        "on_combat_start": { "is_override": false, "script_file"  : "monster_combat_start" },
-        "on_combat_end":   { "is_override": false, "script_file"  : "monster_combat_end"   },
-        "on_attack":       { "is_override": false, "script_file"  : "monster_attack"       },
-        "on_hit":          { "is_override": false, "script_file"  : "monster_hit"          },
-        "on_die":          { "is_override": false, "script_file"  : "monster_die"          },
+        "on_combat_start": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_combat_start" },
+        ],
+        "on_combat_end": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_combat_end"   },
+        ],
+        "on_attack": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_attack"       },
+        ],
+        "on_hit": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_hit"          },
+        ],
+        "on_die": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_die"          },
+        ],
     },
     "Lich": {
-        "on_life_leech":   { "is_override": false, "script_file"  : "lich_life_leech" },
-        "on_hit":          { "is_override": true , "script_file"  : "lich_hit"        },
+        "on_life_leech": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "lich_life_leech" },
+        ],
+        "on_hit": [
+            { "filter_field": null, "filter_value": null, "is_override": true , "script_file"  : "lich_hit"        },
+        ],
     },
     "Boss": {
-        "on_combat_start": { "is_override": false, "script_file"  : "boss_combat_start" },
-        "on_combat_end":   { "is_override": false, "script_file"  : "boss_combat_end"   },
-        "on_hit":          { "is_override": true , "script_file"  : "boss_hit"          },
+        "on_combat_start": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "boss_combat_start" },
+        ],
+        "on_combat_end": [
+            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "boss_combat_end"   },
+        ],
+        "on_hit": [
+            { "filter_field": null, "filter_value": null, "is_override": true , "script_file"  : "boss_hit"          },
+        ],
     },
     "UndeadLord": {
-        "on_combat_start": { "is_override": true , "script_file"  : "undead_lord_combat_start" },
-        "on_hit":          { "is_override": true , "script_file"  : "undead_lord_hit"          },
+        "on_combat_start": [
+            { "filter_field": null, "filter_value": null, "is_override": true , "script_file"  : "undead_lord_combat_start" },
+        ],
+        "on_hit": [
+            { "filter_field": null, "filter_value": null, "is_override": true , "script_file"  : "undead_lord_hit"          },
+        ],
     },
 }
 ```
