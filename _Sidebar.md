@@ -3,7 +3,7 @@
 * [[Scriptor Contents]]
 * [[Notepad⁺⁺ Integration]]
 * [[Create a Script]]
-* [[Call a gml Function]]
+* [[Call a GML Function]]
 
 ## Integrate in your Game
 * [[The Scriptor Broker]]
