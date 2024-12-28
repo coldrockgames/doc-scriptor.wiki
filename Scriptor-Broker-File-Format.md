@@ -15,16 +15,16 @@ Here’s an example of how the configuration for the object model in [[The Scrip
             { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_attack"       },
         ],
         "on_hit": [
-            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_hit"          },
-            { "filter_field": "race", "filter_value": "human", "is_override": false, "script_file"  : "monster_red_blood"    },
+            { "filter_field": null,   "filter_value": null,    "is_override": false, "script_file"  : "monster_hit"          },
             { "filter_field": "race", "filter_value": "human", "is_override": false, "script_file"  : "monster_sound_scream" },
-            { "filter_field": "race", "filter_value": "orc"  , "is_override": false, "script_file"  : "monster_green_blood"  },
             { "filter_field": "race", "filter_value": "orc"  , "is_override": false, "script_file"  : "monster_sound_grunt"  },
-            { "filter_field": "race", "filter_value": "beast", "is_override": false, "script_file"  : "monster_red_blood"    },
             { "filter_field": "race", "filter_value": "beast", "is_override": false, "script_file"  : "monster_sound_squeek" },
         ],
         "on_die": [
-            { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_die"          },
+            { "filter_field": null,   "filter_value": null,    "is_override": false, "script_file"  : "monster_die"          },
+            { "filter_field": "race", "filter_value": "human", "is_override": false, "script_file"  : "monster_red_blood"    },
+            { "filter_field": "race", "filter_value": "orc"  , "is_override": false, "script_file"  : "monster_green_blood"  },
+            { "filter_field": "race", "filter_value": "beast", "is_override": false, "script_file"  : "monster_red_blood"    },
         ],
     },
     "Lich": {
