@@ -1,4 +1,11 @@
-In addition to the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], there are three methods available to connect your in-game broadcasts to the scripts you want to launch.
+In addition to the `start()` and `stop()` methods mentioned in [[The Scriptor Broker]], there are three ways available to connect your in-game broadcasts to the scripts you want to launch.
+
+Each of those ways allows you to set all five components of a [[Broker Event|Broker Events]].
+
+> [!NOTE]
+> Remember: The `filter_field` and `filter_value` are optional!\
+> But if you supply a `filter_field`, the `filter_value` is also required. They are a pair. Both, or none.\
+> To omit them, simply set the arguments to `undefined` when calling any of the functions below.
 
 ## 1. Register Scripts Manually
 These functions operate on a per-script basis, meaning you must call them for each individual event registration.
@@ -12,7 +19,7 @@ These functions operate on a per-script basis, meaning you must call them for ea
 ///		If your game holds the scripts in files, use
 ///		register_file_async(...)
 /// @returns	boolean, whether the script was successfully compiled or not
-static register_script = function(_type, _is_override, _broadcast, _source_code) {
+static register_script = function(_type, _filter_field, _filter_value, _is_override, _broadcast, _source_code) {
 ```
 
 ### register_file_async
@@ -21,16 +28,16 @@ static register_script = function(_type, _is_override, _broadcast, _source_code)
 ///		NOTE: The file will be loaded async and this function supports
 ///		the builder pattern and it returns the async handle!
 ///		To catch the point, when the file is loaded, do something like this:
-///		broker.register_file_async(mytype, "mybroadcast", "myevent.scriptor")
+///		broker.register_file_async(mytype, undefined, undefined, "mybroadcast", "myevent.scriptor")
 ///		.on_finished(function(result) {
 ///			// Do what you want to do
 ///		});
-static register_file_async = function(_type, _is_override, _broadcast, _filename) {
+static register_file_async = function(_type, _filter_field, _filter_value, _is_override, _broadcast, _filename) {
 ```
 The file will be loaded async and the function supports the builder pattern and returns the async handle.
 To catch the point, when the file is loaded, do something like this:
 ```js
-broker.register_file_async(mytype, "mybroadcast", "myevent.scriptor")
+broker.register_file_async(mytype, undefined, undefined, "mybroadcast", "myevent.scriptor")
 .on_finished(function(result) {
     // Do what you want to do
 });
@@ -55,8 +62,13 @@ Instead, you register your entire file tree of scripts from your _included files
 
 The command looks like this:
 ```js
+// Unfiltered event, means, "no filter_field and no filter_value"
 // #broker <sender> <broadcast> [override]
-#broker	Monster monster.combat.attack.start override
+#broker	Monster "monster.combat.attack.start" override
+
+// Filtered event
+// #broker <sender>.<filter_field>: <filter_value> <broadcast> [override]
+#broker	Monster.name: "Rogue*" "monster.combat.attack.start" override
 
 #include raptor
 #include raptor_logger
