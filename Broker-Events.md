@@ -28,4 +28,5 @@ But it's also possible, that you want:
 * "Run a script on a broadcast `combat.monster.died` of a `Boss` object, without any additional filter (run on all bosses) **and ignore other scripts when a boss died**"\
 To achieve this, you can add the same hook, but set `override = true` this time, then it will replace/ignore the `Enemy` script, if a boss dies.
 
-
+---
+Read on the next page, how to [[Register Broker Events]].
