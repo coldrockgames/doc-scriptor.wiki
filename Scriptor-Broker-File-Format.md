@@ -16,6 +16,12 @@ Here’s an example of how the configuration for the object model in [[The Scrip
         ],
         "on_hit": [
             { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_hit"          },
+            { "filter_field": "race", "filter_value": "human", "is_override": false, "script_file"  : "monster_red_blood"    },
+            { "filter_field": "race", "filter_value": "human", "is_override": false, "script_file"  : "monster_sound_scream" },
+            { "filter_field": "race", "filter_value": "orc"  , "is_override": false, "script_file"  : "monster_green_blood"  },
+            { "filter_field": "race", "filter_value": "orc"  , "is_override": false, "script_file"  : "monster_sound_grunt"  },
+            { "filter_field": "race", "filter_value": "beast", "is_override": false, "script_file"  : "monster_red_blood"    },
+            { "filter_field": "race", "filter_value": "beast", "is_override": false, "script_file"  : "monster_sound_squeek" },
         ],
         "on_die": [
             { "filter_field": null, "filter_value": null, "is_override": false, "script_file"  : "monster_die"          },
@@ -51,12 +57,15 @@ Here’s an example of how the configuration for the object model in [[The Scrip
 }
 ```
 ## File Structure Explained
-**1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The **ScriptorBroker** compares these names with the broadcast **sender's type**.
-**2. Events**: Each object contains a list of events (e.g., `on_combat_start`, `on_hit`) that match the broadcast titles. The broker triggers scripts based on these event names.
-**3. Event Definitions**: Each event includes:
+**1. Root-Level Objects**: The root keys (Monster, Lich, Boss, UndeadLord) correspond to the type names of your in-game objects. The **ScriptorBroker** compares these names with the broadcast **sender's type**.\
+**2. Events**: Each object contains a list of events (e.g., `on_combat_start`, `on_hit`) that match the broadcast titles. The broker triggers scripts based on these event names.\
+**3. Event Definitions**: Each event includes the components of a [[Broker Event|Broker Events]]:
+* `filter_field`: The field name to filter. Optional, may also be omitted or set to `null`.
+* `filter_value`: A (wildcard-)string of the value, the `filter_field` must match.
 * `is_override`: A boolean value that determines if the event overrides inherited events.
 * `script_file`: The name of the script file to execute.
 
+In the example above you can see, how such filters can even be used to create sound- and blood-effects based on the type of monster in combat (look at "Monster" -> "on_hit"). This way, you can freely adapt and patch your combat animations without entering game source code.
 
 ## Where to Place Script Files?
 Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
