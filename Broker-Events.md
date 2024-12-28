@@ -29,4 +29,4 @@ But it's also possible, that you want:
 To achieve this, you can add the same hook, but set `override = true` this time, then it will replace/ignore the `Enemy` script, if a boss dies.
 
 ---
-Read on the next page, how to [[Register Broker Events]].
+Read on the next page, how to [[Register Broker Events|Registering Broker Events]].
