@@ -15,13 +15,13 @@ The definition of such a hook has five parts
 
 A few examples, in human language, how these parts can be used:
 
-* "Run a script on a broadcast `combat.monster.died` of an `Enemy` object, whose `name` is like `Undead*`\"
+* "Run a script on a broadcast `combat.monster.died` of an `Enemy` object, whose `name` is like `Undead*`"\
 If `Enemy` is one of the base objects in your game, this will catch not only Enemy broadcasts, but also broadcasts of any child class of `Enemy` you may have designed in your game, like Humans, Orcs, Dragons, Undead,... and so on.
 
 Now imagine, you have hooked a script to every enemy death like shown above, but you want your _Boss Monsters_ to die in a different way, maybe with a camera flight exclusive to each boss, or a specific sound effect.
 
 You can now add another hook like this:
-* "Run a script on a broadcast `combat.monster.died` of a `Boss` object, without any additional filter (run on all bosses)\"
+* "Run a script on a broadcast `combat.monster.died` of a `Boss` object, without any additional filter (run on all bosses)"\
 If you do it like that, an _additional_ script will run after the `Enemy` script, if the died monster was a `Boss`.
 
 But it's also possible, that you want:
