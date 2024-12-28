@@ -65,7 +65,7 @@ Here’s an example of how the configuration for the object model in [[The Scrip
 * `is_override`: A boolean value that determines if the event overrides inherited events.
 * `script_file`: The name of the script file to execute.
 
-In the example above you can see, how such filters can even be used to create sound- and blood-effects based on the type of monster in combat (look at "Monster" -> "on_hit"). This way, you can freely adapt and patch your combat animations without entering game source code.
+In the example above you can see, how such filters can even be used to create sound- and blood-effects based on the type of monster in combat (look at "Monster" -> "on_hit"/"on_die"). This way, you can freely adapt and patch your combat animations without entering game source code.
 
 ## Where to Place Script Files?
 Similar to other `raptor` modules, the _scriptor_ language has its' own configuration file, which can be found in the `__GAME_SETUP__` section of the _raptor project template_.
