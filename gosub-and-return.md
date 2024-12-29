@@ -7,7 +7,7 @@ This is a simple mechanism to create kind of sub routines, which do things, and 
 ## Syntax
 Similar to the `goto` command:
 ```js
-gosub <jumplabel>
+gosub jumplabel
 continues_here_after_return
 
 jumplabel:
