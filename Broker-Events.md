@@ -46,11 +46,5 @@ Each broker event hook is defined by the following five components:
 * This can be achieved by adding the same hook as above but setting `override = true`.
 * When `override` is set, this script replaces any other scripts (like the one for `Enemy`) that would normally run for this broadcast.
 
-
-## Summary
-* ** Flexible Event Handling:** Broker events allow granular control over how and when scripts are executed in response to broadcasts.
-* ** Inheritance Support:** Hooks apply to the specified data type and all its child classes unless explicitly overridden.
-* **Override Mechanism:** Use the `override` flag to replace or ignore base class events for specific scenarios.
-
 ---
 Read on the next page, how to [[Register Broker Events|Registering Broker Events]].
