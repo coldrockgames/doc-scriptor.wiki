@@ -22,6 +22,8 @@
 ## Commands
 * [[var]]
 * [[goto]]
+* [[call]]
+* [[reset]]
 * [[exit]]
 * Loops
     * [[do...until]]
