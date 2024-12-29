@@ -25,7 +25,6 @@
 * [[gosub and return]]
 * [[call]]
 * [[reset]]
-* [[result]]
 * [[exit]]
 * Loops
     * [[do...until]]
