@@ -13,7 +13,7 @@ You can return anything, just like you can return anything with a GML "return" s
 ### Access the result of a script
 You have 2 ways to access the result in GML:
 * As direct return value like `var result = scriptor.run();`
-* Any time after the `.run()` call through `scriptor.get_result()`
+* Any time after the `.run()` call through `scriptor.get_result();`
 
 > [!NOTE]
 > The result of a preceding run is reset, when the `.run()` method of a scriptor is invoked (again).
