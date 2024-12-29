@@ -6,7 +6,7 @@ This is a simple mechanism to create kind of sub routines, which do things, and 
 
 ## Syntax
 Similar to the `goto` command:
-```basic
+```
 gosub jumplabel
 continues_here_after_return
 
@@ -16,7 +16,7 @@ return
 ```
 
 Here is an example, how it looks like in a real script, taken from one of the unit tests of scriptor:
-```basic
+```
 test = 0
 returned = 0
 
