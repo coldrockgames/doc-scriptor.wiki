@@ -1,6 +1,6 @@
 Similar to the `for` loop, the `while` is also an _entry-controlled loop_. It repeats until the condition is false.
 
-### Definition
+## Syntax
 ```
 while <condition>[==true]
    // ...
