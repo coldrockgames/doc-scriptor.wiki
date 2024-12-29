@@ -1,6 +1,6 @@
 The `result` command is your way to return a value to the caller of the script.
 
-> [!NOTE]
+> [!CAUTION]
 > This command **does NOT end the script!**\
 > It just sets a return value, but continues afterwards.
 
