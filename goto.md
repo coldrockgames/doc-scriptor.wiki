@@ -1,6 +1,6 @@
 Scriptor is structured like a command shell script. Since there are no functions, code blocks, constructors or other advanced control mechanisms, the `goto` command plays an important role in managing code flow.
 
-### Definition
+## Syntax
 ```
 goto <jump_label>
 ```
