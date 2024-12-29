@@ -1,4 +1,4 @@
-### Definition
+## Syntax
 ```
 do
     // write the code to be repeated here
