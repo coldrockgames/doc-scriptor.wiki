@@ -10,10 +10,9 @@ As previously mentioned, the ScriptorBroker is a broadcast listener that, by def
 The broker allows you to attach ("hook") scripts to any broadcast by defining a set of rules.
 
 
-So, any broadcast sent in your game (this includes the [raptor-internal broadcasts](https://github.com/Grisgram/gml-raptor/wiki/Raptor-internal-broadcasts)), will be inspected by the broker.\
-The broker allows you to attach ("hook") a script to every possible broadcast.
+##Elements of a Broker Event
 
-The definition of such a hook has five parts
+Each broker event hook is defined by the following five components:
 
 |Element|Type|Example|Description|
 |---|---|---|---|
@@ -23,20 +22,35 @@ The definition of such a hook has five parts
 |Broadcast|`string`|`"combat.monster.died"`|Must be the exact name of a broadcast message (the `.title`). Wildcards are not supported here, as each script must hook to a specific broadcast.|
 |Override|`bool`|`true` or `false`|If the event is an _override_, no base class events can trigger. It replaces them.|
 
-A few examples, in human language, how these parts can be used:
+## Examples in Human Language
 
-* "Run a script on a broadcast `combat.monster.died` of an `Enemy` object, whose `name` is like `Rogue*`"\
-If `Enemy` is one of the base objects in your game, this will catch not only Enemy broadcasts, but also broadcasts of any child class of `Enemy` you may have designed in your game, like Humans, Orcs, Dragons, Undead,... and so on, but it will run _only_, if the `name` of the monster starts with `"Rogue"`.
+### 1. Filtered Hook
 
-Now imagine, you have hooked a script to every enemy death like shown above, but you want your _Boss Monsters_ to die in a different way, maybe with a camera flight exclusive to each boss, or a specific sound effect.
+**"Run a script on a broadcast `combat.monster.died` for an `Enemy` object, whose `name` starts with `Rogue`."**
 
-You can now add another hook like this:
-* "Run a script on a broadcast `combat.monster.died` of a `Boss` object, without any additional filter (run on all bosses)"\
-If you do it like that, an _additional_ script will run after the `Enemy` script, if the died monster was a `Boss`.
+* This hook will trigger for all broadcasts from `Enemy` objects or their child classes (e.g., `Humans`, `Orcs`, `Dragons`, etc.).
+* The script will execute **only ** if the name field of the sender starts with `"Rogue"`.
 
-But it's also possible, that you want:
-* "Run a script on a broadcast `combat.monster.died` of a `Boss` object, without any additional filter (run on all bosses) **and ignore other scripts when a boss died**"\
-To achieve this, you can add the same hook, but set `override = true` this time, then it will replace/ignore the `Enemy` script, if a boss dies.
+### 2. Unfiltered Hook with Multiple Triggers
+
+**"Run a script on a broadcast `combat.monster.died` for a `Boss` object, without any additional filter (run on all bosses)."**
+
+* This hook triggers for all `Boss` objects when they send the `combat.monster.died` broadcast.
+* If the dying monster is a `Boss`, this script runs in addition to any script hooked for `Enemy` objects.
+
+
+### 3. Exclusive Hook with Override
+
+**"Run a script on a broadcast `combat.monster.died` for a `Boss` object, and prevent other scripts from triggering when a boss dies."**
+
+* This can be achieved by adding the same hook as above but setting `override = true`.
+* When `override` is set, this script replaces any other scripts (like the one for `Enemy`) that would normally run for this broadcast.
+
+
+## Summary
+* ** Flexible Event Handling:** Broker events allow granular control over how and when scripts are executed in response to broadcasts.
+* ** Inheritance Support:** Hooks apply to the specified data type and all its child classes unless explicitly overridden.
+* **Override Mechanism:** Use the `override` flag to replace or ignore base class events for specific scenarios.
 
 ---
 Read on the next page, how to [[Register Broker Events|Registering Broker Events]].
