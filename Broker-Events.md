@@ -1,4 +1,14 @@
-A _broker event_ is a compilation of a _data_type_, a _filter_field_, a _filter_value_, a _broadcast_message_ and an _override_ definition. As mentioned earlier, the ScriptorBroker is a broadcast listener, by default listening to `*`, which means: Every broadcast.
+A **broker event** is defined as a combination of the following elements:
+* `data_type`
+* `filter_field`
+* `filter_value`
+* `broadcast_message`
+* `override`
+
+As previously mentioned, the ScriptorBroker is a broadcast listener that, by default, listens to * (all broadcasts). This means every broadcast sent in your game, including [raptor-internal broadcasts](https://github.com/Grisgram/gml-raptor/wiki/Raptor-internal-broadcasts), will be inspected by the broker.
+
+The broker allows you to attach ("hook") scripts to any broadcast by defining a set of rules.
+
 
 So, any broadcast sent in your game (this includes the [raptor-internal broadcasts](https://github.com/Grisgram/gml-raptor/wiki/Raptor-internal-broadcasts)), will be inspected by the broker.\
 The broker allows you to attach ("hook") a script to every possible broadcast.
