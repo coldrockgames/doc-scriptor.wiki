@@ -1,5 +1,5 @@
 The `for` loop, is an _Entry-controlled loop_. It's exit condition is evaluated at the beginning of each iteration. If the condition is false before the first iteration, the loop body will not execute.
-### Definition
+## Syntax
 ```
 for <variable> = <begin> to <end> [step <increment>]
     // ...
