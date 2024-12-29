@@ -1,4 +1,4 @@
-### Syntax
+## Syntax
 ```
 exit <expression>
 ```
