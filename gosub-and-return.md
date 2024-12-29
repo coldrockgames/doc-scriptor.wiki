@@ -1,4 +1,4 @@
-If you ever coded in old basic languages back to the 80's, you might know the `gosub` command already. If not, here's what this does:
+If you ever coded in old basic languages back in the 80's, you might know the `gosub` command already. If not, here's what this does:
 
 In contrast to a `goto`, which simply jumps to a label and continues from there, a `gosub` (read: "goto _sub_ routine") also jumps, but it remembers, where it came from and when a `return` statement is encountered, script execution jumps back to the line after the original `gosub`.
 
