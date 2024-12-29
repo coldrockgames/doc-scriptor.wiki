@@ -51,3 +51,16 @@ Used right, you can satisfy both requirements of "functions" in a programming la
 By simply setting your variables before you `call` the child script.
 * **Receive return values from a function.**\
 By simply accessing your variables after you have `call`ed the child script.
+
+Let's repeat the example from above, but now with bidirectional variable usage:
+```js
+// The called script (the "child")
+// Just set a variable for demonstration
+name = "Hello " + monster_name + ", I am the child"
+```
+```js
+// The executing script (the "parent")
+monster_name = "Orc Warrior"  // Set a script variable before calling the child
+call child
+ilog(name)   // Will print "Hello Orc Warrior, I am the child" now as the child had also access to "monster_name"
+```
