@@ -10,7 +10,7 @@ As previously mentioned, the ScriptorBroker is a broadcast listener that, by def
 The broker allows you to attach ("hook") scripts to any broadcast by defining a set of rules.
 
 
-##Elements of a Broker Event
+## Elements of a Broker Event
 
 Each broker event hook is defined by the following five components:
 
