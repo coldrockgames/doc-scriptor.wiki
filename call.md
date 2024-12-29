@@ -45,3 +45,9 @@ ilog(name)   // Will print nothing, as name does not exist
 call child
 ilog(name)   // Will print "Hello, I am the child" now as the child has set it
 ```
+
+Used right, you can satisfy both requirements of "functions" in a programming language:
+* **Pass in parameters/arguments to a function.**\
+By simply setting your variables before you `call` the child script.
+* **Receive return values from a function.**\
+By simply accessing your variables after you have `call`ed the child script.
