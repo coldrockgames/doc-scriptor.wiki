@@ -1,4 +1,4 @@
-### Definition
+## Syntax
 ```
 if <condition>[== true] then <action>
 ```
