@@ -10,6 +10,10 @@ You can access the return value in GML through `scriptor.get_result()`.
 
 You can return anything, just like you can return anything with a GML "return" statement.
 
+### Access the result of a script
+You have 2 ways to access the result in GML:
+* As direct return value like `var result = scriptor.run();`
+* Any time after the `.run()` call through `scriptor.get_result()`
+
 > [!NOTE]
-> The result of a preceding run is reset, when the `.run()` method of a scriptor is invoked.\
-> You can access the result of the last run through `scriptor.get_result()` but only as long as this scriptor has not been started again.
+> The result of a preceding run is reset, when the `.run()` method of a scriptor is invoked (again).
