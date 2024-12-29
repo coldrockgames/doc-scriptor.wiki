@@ -26,14 +26,14 @@ Each broker event hook is defined by the following five components:
 
 ### 1. Filtered Hook
 
-**"Run a script on a broadcast `combat.monster.died` for an `Enemy` object, whose `name` starts with `Rogue`."**
+**Run a script on a broadcast `combat.monster.died` for an `Enemy` object, whose `name` starts with `Rogue`.**
 
 * This hook will trigger for all broadcasts from `Enemy` objects or their child classes (e.g., `Humans`, `Orcs`, `Dragons`, etc.).
 * The script will execute **only ** if the name field of the sender starts with `"Rogue"`.
 
 ### 2. Unfiltered Hook with Multiple Triggers
 
-**"Run a script on a broadcast `combat.monster.died` for a `Boss` object, without any additional filter (run on all bosses)."**
+**Run a script on a broadcast `combat.monster.died` for a `Boss` object, without any additional filter (run on all bosses).**
 
 * This hook triggers for all `Boss` objects when they send the `combat.monster.died` broadcast.
 * If the dying monster is a `Boss`, this script runs in addition to any script hooked for `Enemy` objects.
@@ -41,7 +41,7 @@ Each broker event hook is defined by the following five components:
 
 ### 3. Exclusive Hook with Override
 
-**"Run a script on a broadcast `combat.monster.died` for a `Boss` object, and prevent other scripts from triggering when a boss dies."**
+**Run a script on a broadcast `combat.monster.died` for a `Boss` object, and prevent other scripts from triggering when a boss dies.**
 
 * This can be achieved by adding the same hook as above but setting `override = true`.
 * When `override` is set, this script replaces any other scripts (like the one for `Enemy`) that would normally run for this broadcast.
