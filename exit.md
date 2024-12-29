@@ -1,4 +1,4 @@
-### Definition
+### Syntax
 ```
 exit <expression>
 ```
