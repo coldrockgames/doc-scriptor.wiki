@@ -2,7 +2,7 @@ These statements allow a more detailed control flow inside a loop.
 
 They work identical to `break` and `continue` you know from gml or other languages.
 
-### Definition
+## Syntax
 ```
 break
 ```
