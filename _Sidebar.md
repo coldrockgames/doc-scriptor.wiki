@@ -22,6 +22,7 @@
 ## Commands
 * [[var]]
 * [[goto]]
+* [[gosub / return]]
 * [[call]]
 * [[reset]]
 * [[exit]]
