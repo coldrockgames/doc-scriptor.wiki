@@ -17,6 +17,7 @@
 * [[Expressions]]
 * [[Assignments]]
 * [[Jump Labels]]
+* [[Callbacks]]
 * [[Comments]]
 
 ## Commands
