@@ -53,7 +53,7 @@ function scriptor_read_script_tree_async(_folder, _file_task_callback = undefine
 # Run an Existing Script
 Loading scripts is not everything, and you are not forced to use the [[The Scriptor Broker]] for all your scripts.
 
-Therefore, `scriptor_run` has been added to the library, to allow you to launch any script any time and optionally specify a bound owner for this execution.\
+Therefore, `scriptor_run` has been added to the library, to allow you to launch any script any time and optionally specify a bound owner for this execution.
 
 > [!NOTE]
 > The script name to launch is the file name of the script.\
