@@ -23,7 +23,20 @@ The function reads an entire file tree of scripts asynchronously in one go into 
 
 The default folder read is the `SCRIPTOR_ROOT_FOLDER` you have set in the `Scriptor_Configuration` file in the `__GAME_SETUP__` folder of the project.
 
-You may set a `_file_task_callback`, which will be invoked for every single file found and it receives the FileAsyncWorker from raptor, so you may add `.on_finished(...)` callbacks to each of those tasks to hook on every loaded file, when it is completed (and compiled).
+You may set a `_file_task_callback`, which will be invoked for every single file found and it will receive the `FileAsyncWorker` from raptor as argument, so you may add `.on_finished(...)` callbacks to each of those tasks to hook on every loaded file, when it is completed (and compiled).
+
+An example, of how to use this to create load/compile success- and error-messages could look like:\
+(Please note, that the `.on_finished` callback of the file task is a standard callback from raptor's async file system, so you receive two arguments: The scripts' source code, as it was a normal file read and a data object, where the `.name` property is set to the script name, that this source code belongs to)
+
+```js
+scriptor_read_script_tree_async(function(_task) {
+	_task
+	.on_finished(function(source_code, data) {
+		ilog($"--- Script {data.name} loaded successfully");
+	})
+	.on_failed(GlobalFileReadError);
+});
+```
 
 ```js
 /// @func	scriptor_read_script_tree_async(_file_task_callback = undefined, _folder = SCRIPTOR_ROOT_FOLDER)
@@ -38,3 +51,19 @@ function scriptor_read_script_tree_async(_folder, _file_task_callback = undefine
 ```
 
 # Run an Existing Script
+Loading scripts is not everything, and you are not forced to use the [[The Scriptor Broker]] for all your scripts.
+
+Therefore, `scriptor_run` has been added to the library, to allow you to launch any script any time and optionally specify a bound owner for this execution.\
+
+> [!NOTE]
+> The script name to launch is the file name of the script.\
+> So, if your script is in the `SCRIPTOR_ROOT_FOLDER` and is named "myscript.scriptor", you will send `myscript` as name.\
+> The script name reflects also the folder structure, so, a script located in "SCRIPTOR_ROOT_FOLDER/monsters/attack.scriptor"
+> will have `monsters/attack` as script name.
+
+```js
+/// @func	scriptor_run(_name, _owner = undefined)
+/// @desc	Runs a loaded scriptor script by its name with an optional owner to bind to.
+///		Returns the exit code of the script.
+function scriptor_run(_name, _owner = undefined) {
+```
