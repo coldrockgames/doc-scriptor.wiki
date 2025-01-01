@@ -4,6 +4,7 @@
 * [[Notepad⁺⁺ Integration]]
 * [[Create a Script]]
 * [[Call a GML Function]]
+* [[Scriptor global functions]]
 
 ## Integrate in your Game
 * [[The Scriptor Broker]]
