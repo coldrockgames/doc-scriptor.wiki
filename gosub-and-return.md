@@ -14,6 +14,17 @@ jumplabel:
 //... some code
 return
 ```
+...but with a twist: `return` may return a value, just like a function does!
+
+Due to the single line architecture of `scriptor`, you can not do an assignment statement with a `gosub`. Instead, the returned value of a `gosub` can be retrieved through the scriptor variable `$res`, which is created when you run a `gosub` command:
+```
+gosub subroutine
+result = $res
+// "result" contains 6 now
+
+subroutine:
+return 4 + 2
+```
 
 Here is an example, how it looks like in a real script, taken from one of the unit tests of scriptor:
 ```
