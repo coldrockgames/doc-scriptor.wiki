@@ -16,7 +16,7 @@ This led to these _general syntax concepts_.
 * Use the `exit` command to terminate the script at any given point.
 
 ### 2. Every command must be on a single line
-* Multi-line statements, builder patterns, and { `code blocks` } are not allowed
+* Multi-line statements, builder patterns, and `{ code blocks }` are not allowed
 * Each line must be self-contained and executable.
 
 ### 3. "if" requires "then"
