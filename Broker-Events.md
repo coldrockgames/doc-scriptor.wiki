@@ -29,7 +29,7 @@ Each broker event hook is defined by the following five components:
 **Run a script on a broadcast `combat.monster.died` for an `Enemy` object, whose `name` starts with `Rogue`.**
 
 * This hook will trigger for all broadcasts from `Enemy` objects or their child classes (e.g., `Humans`, `Orcs`, `Dragons`, etc.).
-* The script will execute **only ** if the name field of the sender starts with `"Rogue"`.
+* The script will execute **only** if the name field of the sender starts with `"Rogue"`.
 
 ### 2. Unfiltered Hook with Multiple Triggers
 
