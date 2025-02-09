@@ -16,6 +16,7 @@ return
 ```
 ...but with a twist: `return` may return a value, just like a function does!
 
+## The `$res` variable
 Due to the single line architecture of `scriptor`, you can not do an assignment statement with a `gosub`. Instead, the returned value of a `gosub` can be retrieved through the scriptor variable `$res`, which is created when you run a `gosub` command:
 ```
 gosub subroutine
