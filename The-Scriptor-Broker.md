@@ -41,6 +41,25 @@ See [[Registering Broker Events]].
 If the type is found _and_ a script with a name equal to the `title` of the broadcast exists, the broker executes the script, dynamically rebinding the sender as the owner (`self.`) of the script.
 * Scripts using the `self.` keyword will refer to the broadcast sender.
 
+## The `$bc` variable
+If your script gets executed through a broker event, the script may access the entire [broadcast instance](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting#broadcast) that has been sent in the script through the `$bc` variable, which is set by the broker.
+
+You can even stop executing additional scripts by setting `handled` to `true`. For more details on how the raptor broadcasts work, see [Broadcasting](https://github.com/Grisgram/gml-raptor/wiki/Broadcasting),
+
+```c
+// if your broker is registered like this or through "register" on the broker...
+#broker your_sender your_broadcast
+
+// ... you may access the broadcast through $bc...
+var name = $bc.title
+
+// ... do something with the sender
+$bc.from.visible = false
+
+// ...and even stop executing additional callbacks
+$bc.handled = true
+```
+
 ## What About Inheritance?
 Good question!
 
