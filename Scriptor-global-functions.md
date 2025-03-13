@@ -61,9 +61,25 @@ Therefore, `scriptor_run` has been added to the library, to allow you to launch 
 > The script name reflects also the folder structure, so, a script located in "SCRIPTOR_ROOT_FOLDER/monsters/attack.scriptor"
 > will have `monsters/attack` as script name.
 
+## scriptor_exists
+```js
+/// @func	scriptor_exists(_name)
+/// @desc	Returns, whether a script with the specified name exists
+function scriptor_exists(_name) {
+```
+
+## scriptor_run
 ```js
 /// @func	scriptor_run(_name, _owner = undefined)
 /// @desc	Runs a loaded scriptor script by its name with an optional owner to bind to.
 ///		Returns the exit code of the script.
 function scriptor_run(_name, _owner = undefined) {
+```
+
+## scriptor_try_run
+```js
+/// @func	scriptor_try_run(_name, _owner = undefined)
+/// @desc	Combines "scriptor_exists" and "scriptor_run" by running the script
+///		only, if it exists (and returns its value). Otherwise, undefined is returned.
+function scriptor_try_run(_name, _owner = undefined) {
 ```
