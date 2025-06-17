@@ -1,6 +1,6 @@
 Like all other `raptor` modules, `scriptor` also adds a configuration file to the `_GAME_SETUP_` section of your project.
 
-This file is simple and straightforward and offers three configuration value:
+This `Scriptor_Configuration` file is simple and straightforward. It offers three configuration value:
 
 ```js
 #macro SCRIPTOR_ROOT_FOLDER		"scripts/"
