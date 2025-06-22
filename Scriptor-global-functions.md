@@ -70,10 +70,13 @@ function scriptor_exists(_name) {
 
 ## scriptor_run
 ```js
-/// @func	scriptor_run(_name, _owner = undefined)
+/// @func	scriptor_run(_name, _owner = undefined, _arguments = undefined)
 /// @desc	Runs a loaded scriptor script by its name with an optional owner to bind to.
 ///		Returns the exit code of the script.
-function scriptor_run(_name, _owner = undefined) {
+///		The _arguments parameter may either be an array of values, that will be forwarded
+///		as { args: } struct to the script, or any struct you choose. It will be forwarded
+///		1:1 to the script
+function scriptor_run(_name, _owner = undefined, _arguments = undefined) {
 ```
 
 ## scriptor_try_run
@@ -81,5 +84,16 @@ function scriptor_run(_name, _owner = undefined) {
 /// @func	scriptor_try_run(_name, _owner = undefined)
 /// @desc	Combines "scriptor_exists" and "scriptor_run" by running the script
 ///		only, if it exists (and returns its value). Otherwise, undefined is returned.
-function scriptor_try_run(_name, _owner = undefined) {
+///		The _arguments parameter may either be an array of values, that will be forwarded
+///		as { args: } struct to the script, or any struct you choose. It will be forwarded
+///		1:1 to the script
+function scriptor_try_run(_name, _owner = undefined, _arguments = undefined) {
+```
+
+## scriptor_remove_script
+```js
+/// @func	scriptor_remove_script(_name)
+/// @desc	Removes a script from the loaded scripts list
+///		Returns true, if the script was found and removed, otherwise false
+function scriptor_remove_script(_name) {
 ```
