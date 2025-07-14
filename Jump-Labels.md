@@ -4,14 +4,14 @@ To address some of the single-line limitations in Scriptor, the `goto` command p
 The `goto` command requires a target, which is defined using _jump labels_.
 
 ### What is a Jump Label?
-A jump label is any word (without spaces) followed by a colon `:`
+A jump label is any word (without spaces) starting with a colon `:`, as you know it from command shells.
 
 Here is an example:
-```js
+```cmd
 if self.enemy.hp > 0 goto skip_over
 self.enemy.set_state("die")
 
-skip_over:   <-- this is the jump label
+:skip_over   <-- this is the jump label
 // continue with the script
 ```
 
