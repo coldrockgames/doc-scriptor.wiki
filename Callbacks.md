@@ -30,7 +30,7 @@ You may set any local _jump label_ in the current script as a callback destinati
 array_sort(myarray, @array_sorter)
 return
 
-array_sorter:
+:array_sorter
 return argument1 - argument0
 ```
 For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [return](https://github.com/coldrockgames/doc-scriptor/wiki/gosub-and-return) command.\
