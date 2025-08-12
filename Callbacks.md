@@ -28,10 +28,10 @@ There's an even more sophisticated way to use callbacks, where you don't have to
 You may set any local _jump label_ in the current script as a callback destination.
 ```js
 array_sort(myarray, @array_sorter)
-exit
+return
 
 array_sorter:
-exit argument1 - argument0
+return argument1 - argument0
 ```
 For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [return](https://github.com/coldrockgames/doc-scriptor/wiki/gosub-and-return) command.\
 This is more elegant **and has better performance** than instantiating a full script as a callback.
