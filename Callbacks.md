@@ -11,9 +11,9 @@ Callbacks are maybe the most powerful feature of Scriptor.
 You receive arguments in your callback script in the same way, they have been handled in earlier versions of GameMaker.
 
 When the callback script gets invoked, it has these variables available:
-* `argument_count` contains the number of supplied arguments
-* `argument0...argumentN` are the arguments in the order they have been passed in
-* `arguments[]` is an array where you can access the arguments in a loop
+* `$argcnt` contains the number of supplied arguments
+* `$arg0...$argN` are the arguments in the order they have been passed in
+* `$args[]` is an array where you can access the arguments in a loop
 
 ## Use Another Script As Callback
 You may set any loaded script as callback for a function, even from subfolders of your `scripts/` directory, like this:
@@ -33,7 +33,7 @@ exit
 array_sorter:
 exit argument1 - argument0
 ```
-For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [[exit]] command.\
+For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [[return]] command.\
 This is more elegant **and has better performance** than instantiating a full script as a callback.
 
 > [!NOTE]
