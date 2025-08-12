@@ -33,7 +33,7 @@ exit
 array_sorter:
 exit argument1 - argument0
 ```
-For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [[return]] command.\
+For each entry in `myarray` the jump label `array_sorter` will run and it returns the sorting result through the [return](https://github.com/coldrockgames/doc-scriptor/wiki/gosub-and-return) command.\
 This is more elegant **and has better performance** than instantiating a full script as a callback.
 
 > [!NOTE]
