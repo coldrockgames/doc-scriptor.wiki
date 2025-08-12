@@ -7,7 +7,7 @@ Callbacks are maybe the most powerful feature of Scriptor.
 @scriptname or @jumplabel
 ```
 
-## How Arguments Are Handled In Callbacks
+## How Arguments Are Handled In Callbacks - `$arg` Variables
 You receive arguments in your callback script in the same way, they have been handled in earlier versions of GameMaker.
 
 When the callback script gets invoked, it has these variables available:
