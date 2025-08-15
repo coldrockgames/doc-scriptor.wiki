@@ -6,10 +6,12 @@
 * [[Create a Script]]
 * [[Call a GML Function]]
 * [[Scriptor global functions]]
+* [[#-Commands]]
 
 ## Integrate in your Game
 * [[The Scriptor Broker]]
 * [[Broker Events]]
+* [[Self-Registering Scripts]]
 * [[Registering Broker Events]]
 * [[Scriptor Broker File Format]]
 
