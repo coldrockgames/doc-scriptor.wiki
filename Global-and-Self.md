@@ -6,12 +6,15 @@ Scriptor operates with _three distinct scopes_, which are essential to understan
 
 ## Script Variable Scope
 
-Script variables are *local* to the script and are automatically deleted when the script ends. You can declare these variables with or without the `var` keyword.
+Script variables are *local* to the script. You can declare these variables with or without the `var` keyword.
 
 ### Advantages of Using `var`
 
 * Declaring a variable with `var` raises an error if the variable already exists, preventing accidental overwrites.
 * This helps maintain clean and error-free code, especially in complex scripts.
+* `var`-Variables are automatically deleted when the script ends.
+
+For more information, see the details about the [[var]] command.
 
 For Example:
 ```js
