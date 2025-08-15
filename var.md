@@ -1,11 +1,9 @@
 The `var` keyword in Scriptor is _optional_ when declaring a script variable but it offers advantages:
 
 * You receive an error, if a variable with the specified name does already exist, so unintentionally overwriting existing variables can not happen.
-* **Auto-Cleanup**. A variable declared with the `var` keyword will be removed from the script at the end.
+* **Auto-Cleanup**. A variable declared with the `var` keyword will be removed from the script at the end.<br/>Keep in mind, that scriptor _preserves variables between runs_. This is important for callbacks which will be launched sometimes many frames after the main code of the script. Variables declared with `var` will automatically vanish.
 
-Keep in mind, that scriptor _preserves variables between runs_. This is important for callbacks which will be launched sometimes many frames after the main code of the script. Variables declared with `var` will automatically vanish.
-
-Using the `var` keyword has no performance impact at runtime.
+* Using the `var` keyword has no performance impact at runtime.
 
 ## Syntax
 ```
