@@ -1,7 +1,11 @@
-The `var` keyword in Scriptor is _optional_ when declaring a script variable.
+The `var` keyword in Scriptor is _optional_ when declaring a script variable but it offers advantages:
 
-Using var offers additional safeguards, such as raising an error if the variable has already been declared in the script. This helps improve code safety by preventing accidental overwrites.\
-However, it has no performance impact at runtime.
+* You receive an error, if a variable with the specified name does already exist, so unintentionally overwriting existing variables can not happen.
+* **Auto-Cleanup**. A variable declared with the `var` keyword will be removed from the script at the end.
+
+Keep in mind, that scriptor _preserves variables between runs_. This is important for callbacks which will be launched sometimes many frames after the main code of the script. Variables declared with `var` will automatically vanish.
+
+Using the `var` keyword has no performance impact at runtime.
 
 ## Syntax
 ```
@@ -47,27 +51,4 @@ var mystruct = { x:255, y:200 }   // This is an error
 var mystruct = {}
 mystruct.x = 255
 mystruct.y = 200
-```
-
-# delete
-This is the counterpart command to `var`. It will remove a variable from the script.
-
-Keep in mind, that scriptor _preserves variables between runs_. This is important for callbacks which will be launched sometimes many frames after the main code of the script.
-
-Therefore, you will receive an error `Variable <name> is already declared in <sourcecode line>` when you run a script multiple times that uses the `var` keyword.
-
-For clean coding and correct resource management you are therefore required to use the `delete` command for every variable declared with `var`. This may look like unnecessary additional effort at first sight, but script can become more and more complex when your game project grows. Using this method you can be sure, that you do not deal with "ghost" variables from previous runs and that you have everything under control.
-
-## Syntax
-```js
-delete <variablename>
-```
-
-## Example
-```js
-var myvar = "hello"
-
-// ...do you script code...
-
-delete myvar
 ```
