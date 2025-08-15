@@ -41,7 +41,7 @@ Unlike arrays, you cannot initialize struct members directly during declaration.
 
 **Invalid Example:**
 ```js
-var mystruct = { x:255, y:200 }   // This is an error
+var mystruct = { x:255, y:200 }   // This is an error (not in GML, but in scriptor)
 ```
 **Valid Example:**
 ```js
