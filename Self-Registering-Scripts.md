@@ -19,4 +19,4 @@ To make a script self-register with the broker upon compile, just tell the compi
 |`[.property:value]`|`.race:Orc`|Put together, this is a broadcast-filter for `Monster.race == "Orc"` and the script will be triggered for Orcs only|
 |`<broadcast>`|`MonsterDied`|The _title_ of a broadcast message to match. Wildcards are not allowed here, each script must be attached to a fully qualified broadcast title|
 
-So in the example above you have just created a script that will run, whenever a Orc dies!
+So in the example above you have just created a script that will run whenever an Orc dies!
