@@ -26,6 +26,7 @@
 
 ## Commands
 * [[var]]
+* [[new]]
 * [[goto]]
 * [[gosub and return]]
 * [[return (without gosub)]]
