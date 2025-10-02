@@ -14,6 +14,7 @@
 * [[Self-Registering Scripts]]
 * [[Registering Broker Events]]
 * [[Scriptor Broker File Format]]
+* [[Extending Scriptor]]
 
 ## Scriptor Syntax
 * [[Syntax Overview]]
