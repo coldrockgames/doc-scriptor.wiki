@@ -22,7 +22,7 @@ Here are some examples from each of the four structs, so you can see how to add 
 
 ## SCRIPTOR_GML_COMMANDS
 ```js
-"gml_abs"		: abs,
+"gml_abs"			: abs,
 "gml_array_first"	: array_first,
 "gml_array_foreach"	: array_foreach,
 "gml_array_get"		: array_get,
