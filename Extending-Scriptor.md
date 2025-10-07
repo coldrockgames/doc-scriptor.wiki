@@ -6,10 +6,10 @@ There are four major components that define the language elements, scriptor unde
 
 |#macro|description|
 |---|---|
-|SCRIPTOR_GML_COMMANDS|This is a list of known gml commands<br/>Native commands like `array_push`, `instance_create`, etc|
-|SCRIPTOR_GML_CONSTANTS|All the known GameMaker constants<br/>Examples are `fa_middle`, `fa_center`, `vk_space`, etc|
-|SCRIPTOR_GML_COLORS|All the GameMaker color constants<br/>Examples are `c_white`, `c_black`, etc|
-|SCRIPTOR_GML_ENUMS|All the known GML (and raptor) enums<br/>Examples are `WindowState.normal|maximized|minized`|
+|`SCRIPTOR_GML_COMMANDS`|This is a list of known gml commands<br/>Native commands like `array_push`, `instance_create`, etc|
+|`SCRIPTOR_GML_CONSTANTS`|All the known GameMaker constants<br/>Examples are `fa_middle`, `fa_center`, `vk_space`, etc|
+|`SCRIPTOR_GML_COLORS`|All the GameMaker color constants<br/>Examples are `c_white`, `c_black`, etc|
+|`SCRIPTOR_GML_ENUMS`|All the known GML (and raptor) enums<br/>Examples are `WindowState.normal|maximized|minized`|
 
 ## Extending Scriptor
 Each of those macros is a pointer to a static struct which simply holds the entries. You may add new members to these structs and they will immediately work, as long as you follow one single simple rule:
