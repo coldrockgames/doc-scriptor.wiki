@@ -7,13 +7,8 @@ Callbacks are maybe the most powerful feature of Scriptor.
 @scriptname or @jumplabel
 ```
 
-## How Arguments Are Handled In Callbacks - `$arg` Variables
-You receive arguments in your callback script in the same way, they have been handled in earlier versions of GameMaker.
-
-When the callback script gets invoked, it has these variables available:
-* `$argcnt` contains the number of supplied arguments
-* `$arg0...$argN` are the arguments in the order they have been passed in
-* `$args[]` is an array where you can access the arguments in a loop
+## Arguments In Callbacks - The `$args` Variable
+You receive arguments in your callback script in the same way as when you supply arguments to your script when executing it: You have access to the [$args](https://github.com/coldrockgames/doc-scriptor/wiki/$-Variables#args) variable.
 
 ## Use Another Script As Callback
 You may set any loaded script as callback for a function, even from subfolders of your `scripts/` directory, like this:
