@@ -56,3 +56,4 @@ At the end of the script, the variables have these values:
 * `test = 1` (The subroutine was entered only once)
 * `never_reached` does not exist, as this line is never hit
 
+Another example can be seen at the page for [[$ Variables]], at [$res](https://github.com/coldrockgames/doc-scriptor/wiki/$-Variables#res).
