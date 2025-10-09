@@ -26,4 +26,4 @@ Both functions offer an `_arguments` parameter. There are four possible things y
 |`undefined`<br/>nothing, skip the parameter|`$args`|If you omit the `_arguments` then `$args` is an empty array|
 |`"Hello World"`<br/>(any single value)|`$args`|The length of `$args` is 1, holding the value|
 |`[ 1, 2, 3 ]`<br/>(an array)|`$args`|`$args` holds a _copy_ of the array, like `[ 1, 2, 3 ]`.<br/>It is NOT the case, that `$args[0]` holds the array!<br/>Send a 3-member-array and `$args` will have 3 members.|
-|`{ foo: "bar" }`<br/>(a struct)|`foo == "bar"`|If you supply a struct, the struct is copied directly<br/>to the script's variables pool.<br/>This way you can even use kind of named arguments,<br/>as each of the struct members is available as variable in the running script|
+|`{ foo: "bar" }`<br/>(a struct)|`foo == "bar"`|If you supply a struct, the struct is copied directly<br/>to the script's variables pool.<br/>This way you can even use kind of named arguments,<br/>as each of the struct members is available as variable<br/>in the running script|
