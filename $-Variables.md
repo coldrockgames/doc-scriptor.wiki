@@ -5,7 +5,7 @@ There are three $variables, each of them has a specific meaning and scope, when 
 # $args
 There are two ways, how a scriptor script gets executed:
 * _Explicitly_ by invoking the `scriptor_run(...)` global function or by calling `yourscript.run(...)` when you hold a script reference in a variable.
-* _Implicitly_ through events, like a [[Self-Registering Script|Self-Registering Scripts]] through the broker or when you register a script as callback for an event or state through the [#script-command in RichJson](https://github.com/coldrockgames/doc-rich-json/wiki/%23script).
+* _Implicitly_ through a [[Callback|Callbacks]] event or a [[Self-Registering Script|Self-Registering Scripts]] through the broker or when you register a script as callback for an event or state through the [#script-command in RichJson](https://github.com/coldrockgames/doc-rich-json/wiki/%23script).
 
 ## Explicit Execution
 Let's look at the signatures of the two ways to execute a script explicitly through a gml call:
