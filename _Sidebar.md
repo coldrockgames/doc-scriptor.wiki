@@ -4,6 +4,7 @@
 * [[Scriptor Configuration]]
 * [[Notepad⁺⁺ Integration]]
 * [[Create a Script]]
+* [[$ Variables]]
 * [[Call a GML Function]]
 * [[Scriptor global functions]]
 * [[#-Commands]]
